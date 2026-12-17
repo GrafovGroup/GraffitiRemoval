@@ -1,0 +1,49 @@
+{
+  "chrome": "159.0.8154.107",
+  "originals": 602,
+  "substitute_images_verified": 220,
+  "links": 822,
+  "views": [
+    [
+      1440,
+      "home-en-desktop",
+      "original"
+    ],
+    [
+      1440,
+      "abbotsford-fr-mobile",
+      "substitute"
+    ],
+    [
+      1440,
+      "abbotsford-en-desktop",
+      "substitute"
+    ],
+    [
+      1440,
+      "home-fr-mobile",
+      "original"
+    ],
+    [
+      390,
+      "home-en-desktop",
+      "original"
+    ],
+    [
+      390,
+      "abbotsford-fr-mobile",
+      "substitute"
+    ],
+    [
+      390,
+      "abbotsford-en-desktop",
+      "substitute"
+    ],
+    [
+      390,
+      "home-fr-mobile",
+      "original"
+    ]
+  ],
+  "errors": []
+}

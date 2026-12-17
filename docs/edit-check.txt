@@ -1,0 +1,17 @@
+{
+  "html_documents_examined": 4235,
+  "documents_changed_by_edit": {
+    "NAV": 2116,
+    "SHELL": 4235,
+    "METHOD": 100,
+    "QUOTE": 2,
+    "MENU": 2119,
+    "ESTIMATE": 1,
+    "CITY": 40,
+    "TITLE": 1,
+    "HEADING": 1,
+    "SCHEMA": 1,
+    "LOCALE": 1
+  },
+  "css_change_confirmed": true
+}

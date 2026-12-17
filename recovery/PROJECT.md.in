@@ -1,0 +1,58 @@
+# Editing GraffitiRemoval.ca
+
+This directory is an independent website project. It has its own content, templates, scripts, styles, images, fonts, metadata, redirect table, build and local server. Move the whole folder anywhere with Python 3.9 or newer. No package installation, Next.js, network service, credentials or environment file is needed.
+
+**Use this as an offline workspace.** Quotes validate locally and return an offline notice. The site cannot receive requests. Telephone and email links can still open real apps. The map areas are local placeholders. Canonical URLs, structured data, social metadata and discovery files preserve the historical domain for reference.
+
+## Preview edits
+
+From this directory, run the following command and visit [the homepage](http://127.0.0.1:8797/) or [the French homepage](http://127.0.0.1:8797/fr).
+
+```sh
+python3 project.py preview
+```
+
+This builds a temporary export and serves it on loopback. Use Ctrl+C to stop, then rerun after editing. Use `--port 8888` for another port. Open pages through the server, since site-root paths and redirects need an HTTP origin. Opening an exported page directly from the file manager can break images, styles and links.
+
+## Build a permanent export
+
+```sh
+python3 project.py build release-01
+python3 project.py serve release-01
+```
+
+Use a new output name on each build. No existing folder will be overwritten. With no folder argument, `build` and `serve` use `dist` beside this file. A package may already include a tested `dist`. The static export can be regenerated from the project. Always edit the sources below, then rebuild. Keep a copy of the archive and a separate backup of your edits.
+
+## Find a page
+
+Page folders follow the public path. The English homepage is `pages/`, the French homepage is `pages/fr/` and the Toronto pressure washing page is `pages/toronto/pressure-washing/`. The paired French page is `pages/fr/toronto/lavage-a-pression/`. The four source files per page are as follows.
+
+| File | What to edit |
+| --- | --- |
+| `body.html` | The page-specific HTML, including headings, paragraphs, FAQ buttons and answers, articles, inline links, image labels and component slots. |
+| `head.html` | The page title, canonical link, hreflang alternatives, description, social metadata, resource preloads and other head elements. |
+| `schema.json` | Ordered JSON-LD entities. Edit the content of each object, keeping its slot in `body.html` such as `{{entity0}}`. If you add or reorder objects, adjust the slots. |
+| `page.json` | Language, menu name, mapping from slots to shared templates and the page-specific `switch` link for desktop and mobile. Values substituted into HTML attributes are escaped. |
+
+The two missing-page documents are generated from `pages/_error/en` and `pages/_error/fr`. Both captured error views display the English fallback. Responses from the preview server retain HTTP 404.
+
+## Shared content
+
+- `templates/layout.html` wraps every page and loads the local client. Keep its security policy in place during editing.
+- `templates/en/` and `templates/fr/` contain localized navigation, footer, quote, calculator and contact call-to-action sections. The dropdown data live in `templates/en-menu.json` and `templates/fr-menu.json`. Keep the menu keys and relative link format.
+- The `cities` folders hold recurring city facts, included services, method lists and nearby-city lists. The `methods-and-sectors` folders hold recurring descriptions. A short hash suffix indicates a different captured version. Inspect each page's component map before changing shared copy. Use a text search for a template name across `pages/` to find affected routes.
+- To specialize a shared block, copy the corresponding template under a new filename and change only the target page's component mapping. Template names in that file are relative to `templates/` without the `.html` extension. A component can use values from its page. Body slots insert the rendered component by name.
+- `public/interface.js` handles navigation, FAQ state, estimates and form behavior. The calculator's numeric ranges, multipliers, method advice and conditional notes are near `rates` and `recommended`. Price prose and JSON-LD are separate historical data. Review those manually when changing rates.
+- `public/interface.css` contains small offline and narrow-screen fixes. The captured compiled styles and font files live under `public/static/`. These styles contain the original site utilities. Arbitrary new utility class names do not generate CSS automatically.
+- Source imagery is under `public/images/`. Browser renditions live in `public/resized/<width>/images/`. Replacing only the source photograph leaves the existing responsive renditions unchanged. Update the referenced `src`, `srcset`, preload and metadata together. The build copies local files and performs no image processing.
+- `public/redirects.json` maps source paths to a status code and destination path. Keep destinations local and avoid loops. The preview additionally removes trailing slashes on valid page paths.
+
+## Example change
+
+For a Toronto-only quote update, locate the relevant paragraph in `pages/toronto/pressure-washing/body.html`. If it is included through `{{facts}}`, check the `facts` component path in that page's `page.json`. Changing `templates/en/cities/toronto/facts.html` affects other Toronto pages that reference it. For a one-page edit, duplicate the template first. Check the paired French page and any alternate URL versions, including French pages with English slugs. Update related schema, metadata and the second language separately. The generator preserves differences between those sources and does not auto-translate or rewrite business claims.
+
+## Moving beyond preview
+
+Serve the static export at a domain root. A production host must map extensionless paths to the associated directory's `index.html` internally, preserve queries, handle the redirect table before directory normalization, set true 404 status codes for misses and serve AVIF, WebP, SVG, WOFF2, CSS, JavaScript and web manifest MIME types. Avoid simultaneous redirects to and from trailing slashes. Test with a new host or isolated staging environment.
+
+The included server is only a loopback preview. It sends a noindex response header, has no TLS or mail service and rejects POST requests. Keep staging non-indexable. Before public launch, verify canonical and alternate URLs, restore or replace quote delivery, review maps and tracking, reconcile sitemap and indexing settings, and test a rollback. The preservation archive's `recovery/FORMS.md` describes the observed contracts.

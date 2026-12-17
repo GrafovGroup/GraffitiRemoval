@@ -1,0 +1,107 @@
+{
+  "compared": 822,
+  "sourceJPEGsChecked": 822,
+  "localHTMLHashesChecked": 822,
+  "sourceURLCount": 364,
+  "sitemapCount": 272,
+  "liveBrowser": "159.0.8154.107",
+  "localBrowser": "159.0.8154.107",
+  "pageShapes": 49,
+  "imagesByGroup": [
+    {
+      "group": "Alternate URLs",
+      "englishPages": 4,
+      "frenchPages": 14,
+      "englishStates": 0,
+      "frenchStates": 0
+    },
+    {
+      "group": "Blog",
+      "englishPages": 12,
+      "frenchPages": 12,
+      "englishStates": 0,
+      "frenchStates": 0
+    },
+    {
+      "group": "Cities",
+      "englishPages": 102,
+      "frenchPages": 102,
+      "englishStates": 0,
+      "frenchStates": 0
+    },
+    {
+      "group": "City services and sectors",
+      "englishPages": 102,
+      "frenchPages": 102,
+      "englishStates": 8,
+      "frenchStates": 8
+    },
+    {
+      "group": "Error pages",
+      "englishPages": 2,
+      "frenchPages": 2,
+      "englishStates": 0,
+      "frenchStates": 0
+    },
+    {
+      "group": "General pages",
+      "englishPages": 10,
+      "frenchPages": 10,
+      "englishStates": 18,
+      "frenchStates": 18
+    },
+    {
+      "group": "Guides and pricing",
+      "englishPages": 36,
+      "frenchPages": 36,
+      "englishStates": 8,
+      "frenchStates": 8
+    },
+    {
+      "group": "Methods",
+      "englishPages": 22,
+      "frenchPages": 22,
+      "englishStates": 0,
+      "frenchStates": 0
+    },
+    {
+      "group": "Provinces and Yukon",
+      "englishPages": 22,
+      "frenchPages": 22,
+      "englishStates": 0,
+      "frenchStates": 0
+    },
+    {
+      "group": "Quote forms",
+      "englishPages": 24,
+      "frenchPages": 26,
+      "englishStates": 12,
+      "frenchStates": 14
+    },
+    {
+      "group": "Sectors",
+      "englishPages": 22,
+      "frenchPages": 22,
+      "englishStates": 0,
+      "frenchStates": 0
+    }
+  ],
+  "sourceResponseDigestsWithoutAMatch": [],
+  "allCaptures": {
+    "byteIdentical": 43,
+    "sameDimensions": 822,
+    "medianMeanChannelError": 0.000985,
+    "medianPercentOver10": 0.0019,
+    "maxPercentOver10": 0.3995,
+    "underOnePercentOver10": 822,
+    "inspect": []
+  },
+  "breakpointMeasurements": 204,
+  "originalHeaderOverhangs": 12,
+  "localHeaderOverhangs": 0,
+  "localPageOverflows": 0,
+  "rebuildFiles": {
+    "interface.css": "a173356067e59647918771d430f738c147fb1476d49a1529083deca324fbc130",
+    "interface.js": "ab4dbc83f2e21377eb8b9bc33cf41f17dc564ed62db174d5f90b39dc8d10ab5b"
+  }
+}

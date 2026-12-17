@@ -1,0 +1,7 @@
+Full edition, verified 312 additional originals including protected visual references
+Matched 5816 original responses and 4219 additional redirects on second read
+Matched 5616 third reads and 5677 host comparisons
+representations {'only paired framework keys changed': 4256, 'byte identical': 1215}
+webp {'byte identical': 1215}
+Reconciled 15700 URLs, 4233 pages and 4256 DOM replays
+Verified 5556 files in export.sha256

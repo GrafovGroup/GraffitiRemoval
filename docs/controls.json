@@ -1,0 +1,265 @@
+{
+  "browser": "159.0.8154.107",
+  "original": {
+    "missing": [],
+    "blocked": {
+      "script": 70,
+      "fetch": 436,
+      "document": 26
+    },
+    "errors": []
+  },
+  "offline": {
+    "missing": [],
+    "blocked": {},
+    "errors": []
+  },
+  "checks": {
+    "calculator /graffiti-removal-cost": {
+      "samples": 5760,
+      "original": "7e9ba58f65b3cae828e91643968bd71e265ad0080e259d0a3b2ac67348424fcc",
+      "offline": "7e9ba58f65b3cae828e91643968bd71e265ad0080e259d0a3b2ac67348424fcc",
+      "matched": true
+    },
+    "calculator /fr/cout-enlevement-graffiti": {
+      "samples": 5760,
+      "original": "c7d727dc27c4cc5ca9eda148b44f238d50314505dd4d4d959e70d5089e53f712",
+      "offline": "c7d727dc27c4cc5ca9eda148b44f238d50314505dd4d4d959e70d5089e53f712",
+      "matched": true
+    },
+    "answers /faq": {
+      "samples": 20,
+      "original": "e8d1ee4c0817aeab2b0a5145d84c16ac0af5a263af71b2e0f6d3e77b84bfa6d6",
+      "offline": "e8d1ee4c0817aeab2b0a5145d84c16ac0af5a263af71b2e0f6d3e77b84bfa6d6",
+      "matched": true
+    },
+    "answers /fr/faq": {
+      "samples": 20,
+      "original": "8acbc88c11764504a9e1cf8923a0afa75eb7e122ebda456bb0759cddfa601a67",
+      "offline": "8acbc88c11764504a9e1cf8923a0afa75eb7e122ebda456bb0759cddfa601a67",
+      "matched": true
+    },
+    "answers /": {
+      "samples": 5,
+      "original": "78f2ac28c693e15f734fdfbe8fc24957a69dc027f8c2f94f5289e243a66962e5",
+      "offline": "78f2ac28c693e15f734fdfbe8fc24957a69dc027f8c2f94f5289e243a66962e5",
+      "matched": true
+    },
+    "menu / 0": {
+      "samples": 10,
+      "original": "53d56199c60c0b7530f8774ea440f4140c2c48023d67b319e7fc7de92ea4601a",
+      "offline": "53d56199c60c0b7530f8774ea440f4140c2c48023d67b319e7fc7de92ea4601a",
+      "matched": true
+    },
+    "menu / 1": {
+      "samples": 10,
+      "original": "7d0ee458d3648b40182e0c584de907ce963c24ee99cdf21bde206809617cee0a",
+      "offline": "7d0ee458d3648b40182e0c584de907ce963c24ee99cdf21bde206809617cee0a",
+      "matched": true
+    },
+    "menu / 2": {
+      "samples": 38,
+      "original": "0aae0e563b7da16923508e5f171d481f245e4b38022d8231b3a1ecae20c22cee",
+      "offline": "0aae0e563b7da16923508e5f171d481f245e4b38022d8231b3a1ecae20c22cee",
+      "matched": true
+    },
+    "answers /fr": {
+      "samples": 5,
+      "original": "f8b0315b7b2a56f62c9814194f5d95d895aeb5e7fbbf2558c8835c106a5579a9",
+      "offline": "f8b0315b7b2a56f62c9814194f5d95d895aeb5e7fbbf2558c8835c106a5579a9",
+      "matched": true
+    },
+    "menu /fr 0": {
+      "samples": 10,
+      "original": "596195e775f02129425c50ae2bbc6dab41dc90a61ff1407549c7b54108544cad",
+      "offline": "596195e775f02129425c50ae2bbc6dab41dc90a61ff1407549c7b54108544cad",
+      "matched": true
+    },
+    "menu /fr 1": {
+      "samples": 10,
+      "original": "ce41fa272711fe4011b6c30099c307e645bd50c073a9dd52ab0759c4e48112ea",
+      "offline": "ce41fa272711fe4011b6c30099c307e645bd50c073a9dd52ab0759c4e48112ea",
+      "matched": true
+    },
+    "menu /fr 2": {
+      "samples": 38,
+      "original": "5d43e4df8cfa5b5ec9c375f5caed68ab3bfa4197227dcb81f5a57c57583cc0da",
+      "offline": "5d43e4df8cfa5b5ec9c375f5caed68ab3bfa4197227dcb81f5a57c57583cc0da",
+      "matched": true
+    },
+    "answers /toronto/pressure-washing": {
+      "samples": 2,
+      "original": "b4e5722ef99d4fee7a95d45e6526e1bf8c837c4479cfbceed0d5bac8d7d48590",
+      "offline": "b4e5722ef99d4fee7a95d45e6526e1bf8c837c4479cfbceed0d5bac8d7d48590",
+      "matched": true
+    },
+    "answers /fr/toronto/lavage-a-pression": {
+      "samples": 2,
+      "original": "e35cf9dfe4a45826267b364bfd9963db1dcbc947b741d7bd1e9fd2938a753e6e",
+      "offline": "e35cf9dfe4a45826267b364bfd9963db1dcbc947b741d7bd1e9fd2938a753e6e",
+      "matched": true
+    },
+    "answers /toronto/commercial-graffiti-removal": {
+      "samples": 3,
+      "original": "18d5791aa58d57aeb74eb02104a167164c802a9e50d6e657a532afdccaa33a7b",
+      "offline": "18d5791aa58d57aeb74eb02104a167164c802a9e50d6e657a532afdccaa33a7b",
+      "matched": true
+    },
+    "answers /fr/toronto/enlevement-graffiti-commercial": {
+      "samples": 3,
+      "original": "e5b21b8b5cad038a1dec9df092f429e8887d477d258a32c2b6fc0d5336218a74",
+      "offline": "e5b21b8b5cad038a1dec9df092f429e8887d477d258a32c2b6fc0d5336218a74",
+      "matched": true
+    },
+    "form /contact": {
+      "samples": 1,
+      "original": "55dd6cfb089825ae087c09cad64e87b0ca430d1ee100b82296f1b8fb47b7bb94",
+      "offline": "55dd6cfb089825ae087c09cad64e87b0ca430d1ee100b82296f1b8fb47b7bb94",
+      "matched": true
+    },
+    "form /contact?jobType=coating-install": {
+      "samples": 1,
+      "original": "891a63c5d42b5fde18ab84ff30e7e977702d59ab760b06dba365d4212da74760",
+      "offline": "891a63c5d42b5fde18ab84ff30e7e977702d59ab760b06dba365d4212da74760",
+      "matched": true
+    },
+    "form /contact?jobType=emergency-removal": {
+      "samples": 1,
+      "original": "39b4c9ad0fb8f3afd850218d8841b5dc007e2ff8735ebb6ea306bed292fadc41",
+      "offline": "39b4c9ad0fb8f3afd850218d8841b5dc007e2ff8735ebb6ea306bed292fadc41",
+      "matched": true
+    },
+    "form /contact?jobType=emergency-removal&surface=stone&method=laser&sqft=125&province=BC&estimate=%241%2C800-%244%2C500&emergency=1": {
+      "samples": 1,
+      "original": "6a578d2e641f59298267adb745e53c744d70a10fafd3c74fa7e048c5b172f642",
+      "offline": "6a578d2e641f59298267adb745e53c744d70a10fafd3c74fa7e048c5b172f642",
+      "matched": true
+    },
+    "form /contact?jobType=emergency-removal&surface=stone&method=paint-over&sqft=125&province=BC&estimate=%24225-%24900&emergency=1": {
+      "samples": 1,
+      "original": "7a71753d8d2b426da2574bc4dd062cb9cad96a01edaca0dd602904b9cde89686",
+      "offline": "7a71753d8d2b426da2574bc4dd062cb9cad96a01edaca0dd602904b9cde89686",
+      "matched": true
+    },
+    "form /contact?jobType=heritage": {
+      "samples": 1,
+      "original": "81a5976782cfa33c4f6bb9299e53b5fee1f23219489e07d760a6c97283c8f7cf",
+      "offline": "81a5976782cfa33c4f6bb9299e53b5fee1f23219489e07d760a6c97283c8f7cf",
+      "matched": true
+    },
+    "form /contact?jobType=municipal-rfp": {
+      "samples": 1,
+      "original": "e4730d4b165ae447c4cd620810c1d404f6be0e0f5663a1b6ae94f7431021d755",
+      "offline": "e4730d4b165ae447c4cd620810c1d404f6be0e0f5663a1b6ae94f7431021d755",
+      "matched": true
+    },
+    "form /contact?jobType=one-time-removal": {
+      "samples": 1,
+      "original": "68c3e3c9bf7319bda48940bfc394c598cad88ed73b69e72c013244a09a26b5d5",
+      "offline": "68c3e3c9bf7319bda48940bfc394c598cad88ed73b69e72c013244a09a26b5d5",
+      "matched": true
+    },
+    "form /contact?jobType=one-time-removal&surface=brick&method=chemical&sqft=20&province=ON&estimate=%24150-%24176": {
+      "samples": 1,
+      "original": "a7f7ddcc0b5320e518a0d02c3e4ae0cca21a0f04876b280878c48a52741f45d6",
+      "offline": "a7f7ddcc0b5320e518a0d02c3e4ae0cca21a0f04876b280878c48a52741f45d6",
+      "matched": true
+    },
+    "form /contact?jobType=other": {
+      "samples": 1,
+      "original": "a1787c38f2a7d043ac0044dba55f7fd2fdfe22c6daf2804e64ef62e3f12a869a",
+      "offline": "a1787c38f2a7d043ac0044dba55f7fd2fdfe22c6daf2804e64ef62e3f12a869a",
+      "matched": true
+    },
+    "form /contact?jobType=property-manager-bulk": {
+      "samples": 1,
+      "original": "5793d311379bdd097fe69c9101006932a4e60b812003f7c1bad606d49f4d3f94",
+      "offline": "5793d311379bdd097fe69c9101006932a4e60b812003f7c1bad606d49f4d3f94",
+      "matched": true
+    },
+    "form /contact?jobType=recurring-management": {
+      "samples": 1,
+      "original": "90ed85c6b5659ba78d69cb40e77e77c1142b640313734e69ee30b256f39de6e4",
+      "offline": "90ed85c6b5659ba78d69cb40e77e77c1142b640313734e69ee30b256f39de6e4",
+      "matched": true
+    },
+    "form /fr/nous-joindre": {
+      "samples": 1,
+      "original": "7604251ba18f52c519f3f096ca35d4cad70f1e399f199c469e0143f5c1c9b5ff",
+      "offline": "7604251ba18f52c519f3f096ca35d4cad70f1e399f199c469e0143f5c1c9b5ff",
+      "matched": true
+    },
+    "form /fr/nous-joindre?jobType=coating-install": {
+      "samples": 1,
+      "original": "c30193b15b0381e2e51b9f392eb95bf6636b0ea18fb4e5528b8fc725b5509f93",
+      "offline": "c30193b15b0381e2e51b9f392eb95bf6636b0ea18fb4e5528b8fc725b5509f93",
+      "matched": true
+    },
+    "form /fr/nous-joindre?jobType=emergency-removal": {
+      "samples": 1,
+      "original": "1a14005821d5e73b0079fb36d080181e11f15fba805c2579cd06c72e9694d9c3",
+      "offline": "1a14005821d5e73b0079fb36d080181e11f15fba805c2579cd06c72e9694d9c3",
+      "matched": true
+    },
+    "form /fr/nous-joindre?jobType=emergency-removal&surface=stone&method=laser&sqft=125&province=BC&estimate=%241%2C800-%244%2C500&emergency=1": {
+      "samples": 1,
+      "original": "23c5247a86cb72590e6e3da3b902ca921124971717706accd0c7bda8f51009dc",
+      "offline": "23c5247a86cb72590e6e3da3b902ca921124971717706accd0c7bda8f51009dc",
+      "matched": true
+    },
+    "form /fr/nous-joindre?jobType=emergency-removal&surface=stone&method=laser&sqft=125&province=BC&estimate=%241%C2%A0800-%244%C2%A0500&emergency=1": {
+      "samples": 1,
+      "original": "92265f0969c4603b08811ee30358f5f65cad847ecc2815535aab14f689958746",
+      "offline": "92265f0969c4603b08811ee30358f5f65cad847ecc2815535aab14f689958746",
+      "matched": true
+    },
+    "form /fr/nous-joindre?jobType=emergency-removal&surface=stone&method=paint-over&sqft=125&province=BC&estimate=%24225-%24900&emergency=1": {
+      "samples": 1,
+      "original": "6bb17938f76453217d0aa50a1371fab74748bdba437d249ee4a8b9c54f851bbf",
+      "offline": "6bb17938f76453217d0aa50a1371fab74748bdba437d249ee4a8b9c54f851bbf",
+      "matched": true
+    },
+    "form /fr/nous-joindre?jobType=heritage": {
+      "samples": 1,
+      "original": "ca6e1d03eb856f58c2800d13d81af67d5569e4a1623509e476e88e4816a9402e",
+      "offline": "ca6e1d03eb856f58c2800d13d81af67d5569e4a1623509e476e88e4816a9402e",
+      "matched": true
+    },
+    "form /fr/nous-joindre?jobType=municipal-rfp": {
+      "samples": 1,
+      "original": "2333e14d9f330076554d1318af4dba649aa47d39c47811eb341a56a6e2910685",
+      "offline": "2333e14d9f330076554d1318af4dba649aa47d39c47811eb341a56a6e2910685",
+      "matched": true
+    },
+    "form /fr/nous-joindre?jobType=one-time-removal": {
+      "samples": 1,
+      "original": "cc274e10ad6b3645d9866f53a269a95fe1b8eee5ba1959e21a664fd6137ecb5a",
+      "offline": "cc274e10ad6b3645d9866f53a269a95fe1b8eee5ba1959e21a664fd6137ecb5a",
+      "matched": true
+    },
+    "form /fr/nous-joindre?jobType=one-time-removal&surface=brick&method=chemical&sqft=20&province=ON&estimate=%24150-%24176": {
+      "samples": 1,
+      "original": "456087b9f99210852804a8525a81381aacf364eefc20dffa752556e3a5941c54",
+      "offline": "456087b9f99210852804a8525a81381aacf364eefc20dffa752556e3a5941c54",
+      "matched": true
+    },
+    "form /fr/nous-joindre?jobType=other": {
+      "samples": 1,
+      "original": "cb180b46643b9a598266e8bfa87afa499423c1dabc54e34f8067242d552c0c94",
+      "offline": "cb180b46643b9a598266e8bfa87afa499423c1dabc54e34f8067242d552c0c94",
+      "matched": true
+    },
+    "form /fr/nous-joindre?jobType=property-manager-bulk": {
+      "samples": 1,
+      "original": "d35d9e7209d9b619a01f1e53703beebb1720a5539f10a4ec9a4a738408fd4330",
+      "offline": "d35d9e7209d9b619a01f1e53703beebb1720a5539f10a4ec9a4a738408fd4330",
+      "matched": true
+    },
+    "form /fr/nous-joindre?jobType=recurring-management": {
+      "samples": 1,
+      "original": "cc2c0b3d9edae650624230a92c9e9c80570917646840fb90a0b406849f3ebaf1",
+      "offline": "cc2c0b3d9edae650624230a92c9e9c80570917646840fb90a0b406849f3ebaf1",
+      "matched": true
+    }
+  }
+}

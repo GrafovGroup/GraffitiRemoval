@@ -1,0 +1,46 @@
+# GraffitiRemoval.ca deletion assessment
+
+**Public website reconstruction is feasible. Permanent deletion of the original service is not recommended yet.** This backup can rebuild and edit the observed site without access to the old host. It cannot establish that the company will still receive a customer enquiry after the old application disappears.
+
+Observations began December 16, 2026 in Toronto. The [recovery instructions](RESTORE.md) explain how to open and rebuild each edition. Keep the original hosting account available through migration. No production change, test submission to production, credential transfer or DNS change took place.
+
+## What survives a loss of hosting
+
+| Material | Preserved | Where to inspect |
+| --- | --- | --- |
+| Public page paths | 4,233, comprising 2,114 English and 2,119 French paths. These include 2,228 preferred URLs and 2,005 aliases. 23 additional quote configurations are captured. | [Page table](pages.csv) · [Language pairs](language-pairs.csv) · [Aliases](aliases.csv) |
+| Public footprint | 15,700 distinct URLs including 4,415 redirects across hosts and schemes, 81 true 404s and 28 misleading 200 responses. The sitemap listed 272 paths. | [Scope and limits](DISCOVERY.md) · [URL ledger](url-map.csv) · [Redirects](redirects.csv) · [Misses](missing.csv) |
+| Assets | 1,332 asset addresses and 3,762 first-party asset responses including the negotiated formats. These include 86 original image and icon paths, 3,645 renditions, 11 fonts, 14 application scripts, two stylesheets, robots.txt, sitemap.xml, llms.txt and the app manifest. | [Inventory](inventory.json) · [Media](images.csv) · [Fonts](fonts.csv) |
+| Image detail | 3,731 image observations and 2,969 distinct digests. The 81 principal source rasters have 15 optimizer widths and three negotiated representations. No separate PDF, office download, audio file or video was found. | [File ledger](asset-map.csv) · [Photo exclusions](MEDIA.md) |
+| Application evidence | 4,256 initial navigation payloads with repeat captures, inline scripts, 728 original browser DOM captures, 4,256 hydrated offline DOMs and original page and asset bodies. | [Responses](../archive/responses.jsonl) · [Navigation data](../archive/representations.jsonl) · [Replay](../archive/replayed/manifest.csv) |
+| Editable business content | 60 content JSON files, 119 Markdown documents and 26 content and search CSVs. The site describes ten service methods, ten sectors, 50 cities, 11 regional pages per language, 18 bilingual keyword topics and five articles per language. It contains 158 tables, eight testimonial occurrences, 10,104 visible question and answer occurrences and 15,294 price mentions across retained paths, including repeats. | [Search offline](lookup.html) · [Editorial guide](../archive/content/README.md) · [Business and contact data](../archive/content/business.json) |
+| Search evidence | 39,329 headings and 10,551 JSON-LD blocks before query repeats, metadata and linking relationships. The independent content comparison covers 10,597 JSON-LD blocks including query states. | [Search review](SEO-AEO.md) · [Migration plan](migration.csv) |
+| Design | 822 original screenshots from 364 URLs and 49 structural groups, including 728 full pages and 94 interaction states. Both sizes cover every sitemap page. There are also 220 replacement renders for the public archive. | [Gallery](../recovery/reference/index.html) · [Typography and layouts](../recovery/reference/README.md) · [Comparisons](../recovery/reference/verification/summary.json) |
+| Standalone project | 4,235 HTML documents including two error documents. Four editable source files per document, 456 shared layout and component files and two menu files. A complete build contains 5,556 files. It includes two calculators, three quote forms with local validation and 10,050 accordion controls. | [Build guide](../recovery/README.md) · [Editing guide](../recovery/PROJECT.md.in) · [Tests](VERIFICATION.md) |
+
+These are observations of a public site, including deliberate aliases. Repetition is retained for fidelity. A visit to every known route does not prove there are no unknown promotions, subdomains or unlinked files. The [discovery record](DISCOVERY.md) identifies the search boundaries. Business claims, prices, testimonials and indexing choices were preserved as found. Confirm them before a relaunch.
+
+## Which copy to keep
+
+The **private recovery ZIP** contains the full photography, original measurements, complete archive, ready-to-edit project, ready-to-preview static export, recovery helper, SHA-256 package inventory, private DNS, TLS, mail and hosting observations and three pairs of inert analytics script captures. Preserve the ZIP, separate ZIP checksum and post-restore report on a second device or independent backup service. Keep private copies access-controlled.
+
+The **[public GitHub repository](https://github.com/grafovgroup/graffitiremoval)** contains the reproducible generator, reviewed archive, content exports, checksums, verification tools and public references. Two restricted source photographs, 90 corresponding renditions and 220 original screenshots are withheld. The repository contains 602 live screenshots plus 220 labelled local renders. Two substitute photographs account for all 32 changed output images. The [exact paths and recovery procedure](MEDIA.md) explain how to recover full fidelity with the private package. Public release of a copy does not verify third-party rights.
+
+The post-publication recovery receipt is stored locally outside the immutable ZIP and Git snapshot. It identifies the actual commit and ZIP digest, fresh directories, build comparisons and browser results. An embedded report cannot authenticate the final bytes of its own package. Check the receipt before relying on either copy.
+
+## What deleting the old service could destroy
+
+- The developer's source, original framework project, server routes, package lockfiles, hosting settings, database, working history, private uploads and unreleased content are not supplied by public HTTP.
+- The quote form's observed fields, JSON contract and validation rules are available. Its actual delivery destination, submission handling, notification logic, queue, spam controls, CRM integration, past or pending leads and storage are unknown. A valid preview displays a local message and sends nothing.
+- Public mail and DNS observations cannot recreate private zones, aliases, forwarding rules, inboxes, account access, certificate keys, provider credentials or delivery reputation. Cancelling a bundled hosting account could also interrupt email or domain control.
+- The archive records analytics and experimentation code and map integration points. It cannot recover account histories, reports, experiment configuration, consent records, search property access or the Google Maps service. The reconstructed maps are labelled placeholders. Analytics, remote recording, tracking, remote experiments, prefetch and outgoing form actions are disabled.
+- The static rebuild preserves original branding, content and document URLs. It uses local AVIF image files and plain browser scripts. Language switches follow the declared translations, clearing contact presets. The smallest layouts wrap long content, the narrow desktop header fits, and error views return 404. Some original SEO problems were deliberately preserved for review. See [all known differences](../recovery/README.md).
+
+## Release conditions before retiring the original
+
+1. Obtain and verify every available source, database, mailbox, lead, configuration and analytics export. Identify what really exists with the operator. Record any unrecoverable loss explicitly. Save two independent protected backups. Check rights to reuse the media.
+2. Retain the domain registration, renewal, authoritative DNS, mailbox and forwarding services. Export the zone and confirm account access. Compare private settings with the network notes in the ZIP. Verify inbound and outbound delivery and routing separately.
+3. Recreate the [quote backend](../recovery/FORMS.md) on isolated staging. Verify validation, privacy, attribution, abuse controls, error reporting, retries and storage. Have a designated recipient confirm receipt of a synthetic request in each language with an estimate. No production submission was attempted here.
+4. Review the [redirect and search plan](SEO-AEO.md). Preserve working paths and scheme and host behavior until an approved change. Review 84 indexing conflicts, 20 invalid service URLs, inaccurate image dimensions and copy discrepancies. Keep staging noindexed. Confirm intended production indexing separately.
+5. Restore and monitor only approved integrations. Verify HTTPS, redirects, responsive rendering, maps if required, tracking permissions, accessibility, forms and contact channels from the replacement host. Have a tested rollback and keep both environments available during cutover.
+6. Retire old hosting only after data owners accept the residual losses, incoming work reaches its recipient, and the replacement has operated successfully. Maintain DNS, mail, domain control and offline recovery copies independently of that cancellation.

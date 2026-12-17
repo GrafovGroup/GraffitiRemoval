@@ -1,0 +1,1762 @@
+[
+  {
+    "image": "public/abbotsford-en-desktop.jpg",
+    "original": "images/abbotsford-en-desktop.jpg",
+    "route": "/abbotsford",
+    "sha256": "8d08cac5acf3606241d003cf84e66ca5fc60adf0b8ef8a21485cb4c88fe26a31",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/abbotsford-en-mobile.jpg",
+    "original": "images/abbotsford-en-mobile.jpg",
+    "route": "/abbotsford",
+    "sha256": "d2f8aee7ab546b093343fcfca9a37e71348f3db97830d178b74404a7737eb7de",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/abbotsford-fr-desktop.jpg",
+    "original": "images/abbotsford-fr-desktop.jpg",
+    "route": "/fr/abbotsford",
+    "sha256": "7496d09eccbcb5e3d4e1bb7d27d5a499d662c2df6019544c9f077302fa816763",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/abbotsford-fr-mobile.jpg",
+    "original": "images/abbotsford-fr-mobile.jpg",
+    "route": "/fr/abbotsford",
+    "sha256": "65daa1c101501d3d1f6e8cebf1cfc7a50148ed3b2deebaa353da322551f5efc3",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/barrie-en-desktop.jpg",
+    "original": "images/barrie-en-desktop.jpg",
+    "route": "/barrie",
+    "sha256": "be3d324380489528427ff5bb6cdc04a15d1cb2999fda6ca0c5ff5f499294cead",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/barrie-en-mobile.jpg",
+    "original": "images/barrie-en-mobile.jpg",
+    "route": "/barrie",
+    "sha256": "5efb7feeebe2f4ecc9f15e56efabf7c9fd123bffc47446c4da5d0960d88433f8",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/barrie-fr-desktop.jpg",
+    "original": "images/barrie-fr-desktop.jpg",
+    "route": "/fr/barrie",
+    "sha256": "3ef11bccebeb48f78b76c6dedc26081c2d3d9aeea30c08dd171dde4d300074c8",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/barrie-fr-mobile.jpg",
+    "original": "images/barrie-fr-mobile.jpg",
+    "route": "/fr/barrie",
+    "sha256": "931e6501c7ccc68db1efb34639685c660a03857e3acfd4f5848719e5ac6c8920",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/brampton-en-desktop.jpg",
+    "original": "images/brampton-en-desktop.jpg",
+    "route": "/brampton",
+    "sha256": "17370a29f6c803860167a52a1b5018561a30c0215c0fc148e5ecba6e974dae8d",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/brampton-en-mobile.jpg",
+    "original": "images/brampton-en-mobile.jpg",
+    "route": "/brampton",
+    "sha256": "5e1478787bc938a0bfa536d3ab763ac1a1b903c680a2778888f06373e29ef4f5",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/brampton-fr-desktop.jpg",
+    "original": "images/brampton-fr-desktop.jpg",
+    "route": "/fr/brampton",
+    "sha256": "1ebde674e862b4203f35615a98d9a5678039c7790c92be3f5977caeecaae53e4",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/brampton-fr-mobile.jpg",
+    "original": "images/brampton-fr-mobile.jpg",
+    "route": "/fr/brampton",
+    "sha256": "be774cf8a5f7d3734fcea1c797ab23ea7721f0d5f7ad339481c4ed4ede3fbcf2",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/brandon-en-desktop.jpg",
+    "original": "images/brandon-en-desktop.jpg",
+    "route": "/brandon",
+    "sha256": "fc8818a168a904967b41c63d625c1d1485c713e7718f287ba0f0b7d8f5a5c7c7",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/brandon-en-mobile.jpg",
+    "original": "images/brandon-en-mobile.jpg",
+    "route": "/brandon",
+    "sha256": "2cc16661cfb5e956f99b22228763f47c14428f1c1af03ee2638e649f2add2775",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/brandon-fr-desktop.jpg",
+    "original": "images/brandon-fr-desktop.jpg",
+    "route": "/fr/brandon",
+    "sha256": "7f2b2a58e8d6887b03d05acf382b18eb2aac2db30f7c30d161c5dbc4aa9e0f07",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/brandon-fr-mobile.jpg",
+    "original": "images/brandon-fr-mobile.jpg",
+    "route": "/fr/brandon",
+    "sha256": "ba6f293d2872c087fe7879346ec76f2a4bee66309b08cd2ca4e92b1f56d67be9",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/burnaby-en-desktop.jpg",
+    "original": "images/burnaby-en-desktop.jpg",
+    "route": "/burnaby",
+    "sha256": "1a014d24029ed4a0e17cd2637916c4fb4adba4894be4d1a4f267ea017c581a20",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/burnaby-en-mobile.jpg",
+    "original": "images/burnaby-en-mobile.jpg",
+    "route": "/burnaby",
+    "sha256": "0899bca5c037ff09a22b7127cef725eeabbda39c4ddf19a15db7ec934823f0ca",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/burnaby-fr-desktop.jpg",
+    "original": "images/burnaby-fr-desktop.jpg",
+    "route": "/fr/burnaby",
+    "sha256": "668b785dfd503aa38d233a6af8b625776ee5fa2ea0ec8065baff034c563c47d3",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/burnaby-fr-mobile.jpg",
+    "original": "images/burnaby-fr-mobile.jpg",
+    "route": "/fr/burnaby",
+    "sha256": "107d51a882182e4dae61d89c9a8f8fe04de30b18d54cc624e628fd491cef5d3e",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/calgary-en-desktop.jpg",
+    "original": "images/calgary-en-desktop.jpg",
+    "route": "/calgary",
+    "sha256": "14d8bae9fdbf4983f85c829ea0f6e77c34a2d7be758ebff98e50b8733e2755c8",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/calgary-en-mobile.jpg",
+    "original": "images/calgary-en-mobile.jpg",
+    "route": "/calgary",
+    "sha256": "eaa5f1e32c13cc94b57ed9349b1712d20671e9284977299a1dc50cabda7671d6",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/calgary-fr-desktop.jpg",
+    "original": "images/calgary-fr-desktop.jpg",
+    "route": "/fr/calgary",
+    "sha256": "c798e570719f7fcdec99a6b23bccdb934a743f6a9cc2c36872153d337fb43702",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/calgary-fr-mobile.jpg",
+    "original": "images/calgary-fr-mobile.jpg",
+    "route": "/fr/calgary",
+    "sha256": "ae2aca11a99e081ecf132575df465980cc1e823cdea85de8fd83d10aba4db674",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/cambridge-en-desktop.jpg",
+    "original": "images/cambridge-en-desktop.jpg",
+    "route": "/cambridge",
+    "sha256": "b2b45e50fdc493341d2d9ebb6be7dce399d6eeefb00220969b6350309bfd6fd6",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/cambridge-en-mobile.jpg",
+    "original": "images/cambridge-en-mobile.jpg",
+    "route": "/cambridge",
+    "sha256": "fef1d2264c0a675e7f279b08963f0dff07f50c2de054f1a18c8be5858936ca4d",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/cambridge-fr-desktop.jpg",
+    "original": "images/cambridge-fr-desktop.jpg",
+    "route": "/fr/cambridge",
+    "sha256": "512f528549219171d298ff86c4b375588749bce6e03ab0fa89c7d357cde37453",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/cambridge-fr-mobile.jpg",
+    "original": "images/cambridge-fr-mobile.jpg",
+    "route": "/fr/cambridge",
+    "sha256": "9310f696d53fadc0943330ea1ab2d8c50bb4399f12b9f045457d612a0d2ccc89",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/charlottetown-en-desktop.jpg",
+    "original": "images/charlottetown-en-desktop.jpg",
+    "route": "/charlottetown",
+    "sha256": "077b709ea742e99f1a6c968cfd85e71411efbba7d700b544aba81cc4a7f1a07c",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/charlottetown-en-mobile.jpg",
+    "original": "images/charlottetown-en-mobile.jpg",
+    "route": "/charlottetown",
+    "sha256": "eea761e908efae645e13d3fdd78b24e48d540b36157aea9ed96bd7eb0b28dd2a",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/charlottetown-fr-desktop.jpg",
+    "original": "images/charlottetown-fr-desktop.jpg",
+    "route": "/fr/charlottetown",
+    "sha256": "0669b288cbe213d29da0d9873aa580671247d36eabccd52c484f2a0a5515b925",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/charlottetown-fr-mobile.jpg",
+    "original": "images/charlottetown-fr-mobile.jpg",
+    "route": "/fr/charlottetown",
+    "sha256": "1e97b27e79a6361818a670711305f9bd537f862d7a7d488eb6bcc003b591ef0f",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/chemical-removal-en-desktop.jpg",
+    "original": "images/chemical-removal-en-desktop.jpg",
+    "route": "/chemical-removal",
+    "sha256": "791f128244962d9ddede89aa3dd79ce6272bedada8bffb0d4e1277b5782566c5",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/chemical-removal-en-mobile.jpg",
+    "original": "images/chemical-removal-en-mobile.jpg",
+    "route": "/chemical-removal",
+    "sha256": "0417320a990a34c4ac1e7345629045c8c02fd1816cbf2be3f2734119938d4447",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/chemical-removal-fr-desktop.jpg",
+    "original": "images/chemical-removal-fr-desktop.jpg",
+    "route": "/fr/enlevement-chimique",
+    "sha256": "bade1e7f2fd77da02a2203127283b27c9479da08bcffc2600e26634248eae170",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/chemical-removal-fr-mobile.jpg",
+    "original": "images/chemical-removal-fr-mobile.jpg",
+    "route": "/fr/enlevement-chimique",
+    "sha256": "790e8c42728f1a90b889750fe9aa21c8205100629369bc3edcbc13f55c4975d8",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/coquitlam-en-desktop.jpg",
+    "original": "images/coquitlam-en-desktop.jpg",
+    "route": "/coquitlam",
+    "sha256": "084b3824b8a9e79ac8d6415f38c7510c8a33daa4ce672a7eb138cdb551758d63",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/coquitlam-en-mobile.jpg",
+    "original": "images/coquitlam-en-mobile.jpg",
+    "route": "/coquitlam",
+    "sha256": "660d7880714a14137de75c3b772ef59c232952b95520733c5b2af8fb747bc90e",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/coquitlam-fr-desktop.jpg",
+    "original": "images/coquitlam-fr-desktop.jpg",
+    "route": "/fr/coquitlam",
+    "sha256": "d42a031e8ae1eb87bba0dcb3967180d2b27c52db69e054dd955b5207dd81bc66",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/coquitlam-fr-mobile.jpg",
+    "original": "images/coquitlam-fr-mobile.jpg",
+    "route": "/fr/coquitlam",
+    "sha256": "20d3b7cce70a9ff938c2c8b0e4f0812d03dc561a05497c48f5e7481b6d3d5f44",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/edmonton-en-desktop.jpg",
+    "original": "images/edmonton-en-desktop.jpg",
+    "route": "/edmonton",
+    "sha256": "5bb51c5f353bfd2b1953f4bc5371a2a4d21258cd47a7a2c8b8b858b2a32152d0",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/edmonton-en-mobile.jpg",
+    "original": "images/edmonton-en-mobile.jpg",
+    "route": "/edmonton",
+    "sha256": "b68d982541eb4d5a12b9039b4c35e4011a0725ec9c455603f9790f89486537ce",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/edmonton-fr-desktop.jpg",
+    "original": "images/edmonton-fr-desktop.jpg",
+    "route": "/fr/edmonton",
+    "sha256": "daeb92cf65c345013af08028c3ca9d6bc429be0a69c9f5da5af261385f09d5fc",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/edmonton-fr-mobile.jpg",
+    "original": "images/edmonton-fr-mobile.jpg",
+    "route": "/fr/edmonton",
+    "sha256": "d73b720bda4b74b36ffc67627a38758e5093f100cb52898b4d095c6e3e66ea64",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/etobicoke-en-desktop.jpg",
+    "original": "images/etobicoke-en-desktop.jpg",
+    "route": "/etobicoke",
+    "sha256": "0006d689fb2798f964664d3d93674ada1867491a699bf3f4ef8588874d701c2a",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/etobicoke-en-mobile.jpg",
+    "original": "images/etobicoke-en-mobile.jpg",
+    "route": "/etobicoke",
+    "sha256": "0794116ac352d7acc9dbe3b0249e50f49ee95d7b917cd349b747e39115b539a7",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/etobicoke-fr-desktop.jpg",
+    "original": "images/etobicoke-fr-desktop.jpg",
+    "route": "/fr/etobicoke",
+    "sha256": "3da72987f1fbafe12d300583141e0e7fad6b9f57638886791d6527b1729e76bb",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/etobicoke-fr-mobile.jpg",
+    "original": "images/etobicoke-fr-mobile.jpg",
+    "route": "/fr/etobicoke",
+    "sha256": "b65af4a90540c9261dc8d3406d359a9b6ac56d7fb74691a2b441ceed15254d2f",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/fredericton-en-desktop.jpg",
+    "original": "images/fredericton-en-desktop.jpg",
+    "route": "/fredericton",
+    "sha256": "33c2b9c85413477c19ba700c6dbafec628735f1de86767a792ed9622654d4244",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/fredericton-en-mobile.jpg",
+    "original": "images/fredericton-en-mobile.jpg",
+    "route": "/fredericton",
+    "sha256": "5c7d61271a55a746b638eb2f8c284bd71fa91917d7269a6312fa8556ef405597",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/fredericton-fr-desktop.jpg",
+    "original": "images/fredericton-fr-desktop.jpg",
+    "route": "/fr/fredericton",
+    "sha256": "3524521dcbdacacb090bdc7845b8a7f15ee37a261357e5aa3bf337c9c3a73520",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/fredericton-fr-mobile.jpg",
+    "original": "images/fredericton-fr-mobile.jpg",
+    "route": "/fr/fredericton",
+    "sha256": "4cede1e31511d2f8a448909eed59cd3644cbec91f8fc1bee1d3c94a9d3d96b7f",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/gatineau-en-desktop.jpg",
+    "original": "images/gatineau-en-desktop.jpg",
+    "route": "/gatineau",
+    "sha256": "1ef8f1bf654387a879807dd48d06c748d30091857fe9d6bdc26b6cdc26b6560a",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/gatineau-en-mobile.jpg",
+    "original": "images/gatineau-en-mobile.jpg",
+    "route": "/gatineau",
+    "sha256": "0834870499c4dc82a1e4e44e846c1b1af9bb21139a5345ba92495f56746c4ba8",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/gatineau-fr-desktop.jpg",
+    "original": "images/gatineau-fr-desktop.jpg",
+    "route": "/fr/gatineau",
+    "sha256": "3d658f46247c4d43ef2c2338ccc9eecbd6dac058048ab3a3df4085b5d2e782ca",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/gatineau-fr-mobile.jpg",
+    "original": "images/gatineau-fr-mobile.jpg",
+    "route": "/fr/gatineau",
+    "sha256": "063ea51e2f681339e944e94331730621edbedea661f4891d226c5ca4d98af5c0",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/guelph-en-desktop.jpg",
+    "original": "images/guelph-en-desktop.jpg",
+    "route": "/guelph",
+    "sha256": "6ee99b39f20d8f5643563509358a6f57912d006ba43d27f736219b1e1bff50b9",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/guelph-en-mobile.jpg",
+    "original": "images/guelph-en-mobile.jpg",
+    "route": "/guelph",
+    "sha256": "a780cca383522956161f819b84cdff2819df4e9e11ca058309715315d162fad2",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/guelph-fr-desktop.jpg",
+    "original": "images/guelph-fr-desktop.jpg",
+    "route": "/fr/guelph",
+    "sha256": "af9945d9d1caedae38658e8d19d0b41ade8d0276f7a53d55fac3762fbe409f07",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/guelph-fr-mobile.jpg",
+    "original": "images/guelph-fr-mobile.jpg",
+    "route": "/fr/guelph",
+    "sha256": "11e98177519024ed4285fe13c1b8af5f2333b211cb3894e52b65e220755ab40b",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/halifax-en-desktop.jpg",
+    "original": "images/halifax-en-desktop.jpg",
+    "route": "/halifax",
+    "sha256": "294ba83348b4afa6443d58370ee3ae6d906421ed4263bc2058388a61678f2209",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/halifax-en-mobile.jpg",
+    "original": "images/halifax-en-mobile.jpg",
+    "route": "/halifax",
+    "sha256": "4fce5a8fe90d9bcb4430f6baec6db2ed483b3edcf7ac4ee0ac5eb2908923892c",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/halifax-fr-desktop.jpg",
+    "original": "images/halifax-fr-desktop.jpg",
+    "route": "/fr/halifax",
+    "sha256": "72003c86d0ad87bed98925de17fa39962425756e13b2c48cbb9b1875d9c73a2a",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/halifax-fr-mobile.jpg",
+    "original": "images/halifax-fr-mobile.jpg",
+    "route": "/fr/halifax",
+    "sha256": "422def19d88f5486d8196a1d2f1d85fc70e7fb93e58b1bf25087332148e99742",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/hamilton-en-desktop.jpg",
+    "original": "images/hamilton-en-desktop.jpg",
+    "route": "/hamilton",
+    "sha256": "d8f6ce75588ca02d37a2a26b079e44481a7f6ba4ff6ec54001b740e3b2c8bf5b",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/hamilton-en-mobile.jpg",
+    "original": "images/hamilton-en-mobile.jpg",
+    "route": "/hamilton",
+    "sha256": "e80a0183ec3e725de5a85d18590e8df0a28df607f219bc90057f5de99706faf4",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/hamilton-fr-desktop.jpg",
+    "original": "images/hamilton-fr-desktop.jpg",
+    "route": "/fr/hamilton",
+    "sha256": "fddce079ed5d227b8aec1574b1851d322b5ddd70df78293666564f47814f9036",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/hamilton-fr-mobile.jpg",
+    "original": "images/hamilton-fr-mobile.jpg",
+    "route": "/fr/hamilton",
+    "sha256": "de9b60946438df0e4a8b1bbb4cbd36c3755bf4c0b876a052cab8b40486c46773",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/heritage-building-removal-en-desktop.jpg",
+    "original": "images/heritage-building-removal-en-desktop.jpg",
+    "route": "/heritage-building-removal",
+    "sha256": "33ed8b8e76e7cd7bac999e8bbfe4dc2b204adef0bdfbde8efd2f0f1fafee688e",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/heritage-building-removal-en-mobile.jpg",
+    "original": "images/heritage-building-removal-en-mobile.jpg",
+    "route": "/heritage-building-removal",
+    "sha256": "c0fd8ef7e88f253ace55c838845f78f8cc18d0837c3bfa97f29c17be278f51d9",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/heritage-building-removal-fr-desktop.jpg",
+    "original": "images/heritage-building-removal-fr-desktop.jpg",
+    "route": "/fr/enlevement-batiments-patrimoniaux",
+    "sha256": "af4946825a45293c22ba82ad9be402d949215ddca35f2bdad9f9ee55dab40584",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/heritage-building-removal-fr-mobile.jpg",
+    "original": "images/heritage-building-removal-fr-mobile.jpg",
+    "route": "/fr/enlevement-batiments-patrimoniaux",
+    "sha256": "c00f9de13350d4e32e7c436c45b0ea9ec435ba4ee01bbe6c94afc49204cf3e59",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/kelowna-en-desktop.jpg",
+    "original": "images/kelowna-en-desktop.jpg",
+    "route": "/kelowna",
+    "sha256": "16629dbca1153f95a951e25b1f4a20b362c38abf4eece53230dd971d3b6a8dd8",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/kelowna-en-mobile.jpg",
+    "original": "images/kelowna-en-mobile.jpg",
+    "route": "/kelowna",
+    "sha256": "50051931737ed69b4a368604e4e000ab785b4a54e53d4bed87435e8e11182634",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/kelowna-fr-desktop.jpg",
+    "original": "images/kelowna-fr-desktop.jpg",
+    "route": "/fr/kelowna",
+    "sha256": "9bc6abdfbc5527b08b48a2773d7f98323d1e9b6c9896bfec8d45a874a8692458",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/kelowna-fr-mobile.jpg",
+    "original": "images/kelowna-fr-mobile.jpg",
+    "route": "/fr/kelowna",
+    "sha256": "191c3beb8e489883cbaef4fcc178bb2d3f180b735f156d7f186859c699af628b",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/kitchener-en-desktop.jpg",
+    "original": "images/kitchener-en-desktop.jpg",
+    "route": "/kitchener",
+    "sha256": "a10454850b53c2ccf059d7a2d12c4a82ea1fa1fa79b99de79156fd845dbb8469",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/kitchener-en-mobile.jpg",
+    "original": "images/kitchener-en-mobile.jpg",
+    "route": "/kitchener",
+    "sha256": "f9baafb54a8d66ff5ab8a6cf410cb88f642c68fd985de0674c58b82f09f882ce",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/kitchener-fr-desktop.jpg",
+    "original": "images/kitchener-fr-desktop.jpg",
+    "route": "/fr/kitchener",
+    "sha256": "982381d9e245a9881ca899983ff20999fb4d948e46372928a9413e4965b0e842",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/kitchener-fr-mobile.jpg",
+    "original": "images/kitchener-fr-mobile.jpg",
+    "route": "/fr/kitchener",
+    "sha256": "73b6b52af5afdc4294e414832551705f3ad364983cbf2a8f822423b302b12f00",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/laval-en-desktop.jpg",
+    "original": "images/laval-en-desktop.jpg",
+    "route": "/laval",
+    "sha256": "a36c4381dcd5bfe87e3d32576136ef355b5d08c7b4902dbae87137bf0e01f361",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/laval-en-mobile.jpg",
+    "original": "images/laval-en-mobile.jpg",
+    "route": "/laval",
+    "sha256": "3bce9efd807788854ef7c934f9874abb96da13bf5776d509075b9054291fe020",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/laval-fr-desktop.jpg",
+    "original": "images/laval-fr-desktop.jpg",
+    "route": "/fr/laval",
+    "sha256": "1960df62e189cea46d65522761f8544de782da43edc292758d2ea752128d3f33",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/laval-fr-mobile.jpg",
+    "original": "images/laval-fr-mobile.jpg",
+    "route": "/fr/laval",
+    "sha256": "cd1ccfd5807e38d16ef0a0fab0cc0e954b92b4628c800cb5538bfb0df7d68f42",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/lethbridge-en-desktop.jpg",
+    "original": "images/lethbridge-en-desktop.jpg",
+    "route": "/lethbridge",
+    "sha256": "48ba59a356552b8ba3c187174d70f56e51fc49eed53e3049605dce0fb04cd1cd",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/lethbridge-en-mobile.jpg",
+    "original": "images/lethbridge-en-mobile.jpg",
+    "route": "/lethbridge",
+    "sha256": "f1095a8df050fec88927d92eeb1e8dbd129d854fa4717b0b2165e90618542ef9",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/lethbridge-fr-desktop.jpg",
+    "original": "images/lethbridge-fr-desktop.jpg",
+    "route": "/fr/lethbridge",
+    "sha256": "53f4a37866f06f8ee49eb27049cde5daa05b14c9a6109a9fa6d39444eec213f9",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/lethbridge-fr-mobile.jpg",
+    "original": "images/lethbridge-fr-mobile.jpg",
+    "route": "/fr/lethbridge",
+    "sha256": "3f7e2c244ed144e3cce12c0f98b9b55e0b245e309b30e88ca58cf626e1746c3e",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/london-en-desktop.jpg",
+    "original": "images/london-en-desktop.jpg",
+    "route": "/london",
+    "sha256": "29c8918a6106d5cf1b05ea2f7f2c0492e686954786ff3503df56bd05c5829d88",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/london-en-mobile.jpg",
+    "original": "images/london-en-mobile.jpg",
+    "route": "/london",
+    "sha256": "0d148b2423415c6a51d1d7444e9159b1063ec8de3ef1f7ef4a4cf95c0a7e7b58",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/london-fr-desktop.jpg",
+    "original": "images/london-fr-desktop.jpg",
+    "route": "/fr/london",
+    "sha256": "96c1f609af7fb5a9fd190464244074d7893f7430eb74fddc3db3efd66f308801",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/london-fr-mobile.jpg",
+    "original": "images/london-fr-mobile.jpg",
+    "route": "/fr/london",
+    "sha256": "b94e6ed375da04dda09eab3fb5f2985cdede9bd227aa8a8701505340119acbc1",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/longueuil-en-desktop.jpg",
+    "original": "images/longueuil-en-desktop.jpg",
+    "route": "/longueuil",
+    "sha256": "b8c84d0778b329e5ee12c5c26418c009638f370efec82af0262aa32dd3ac10b2",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/longueuil-en-mobile.jpg",
+    "original": "images/longueuil-en-mobile.jpg",
+    "route": "/longueuil",
+    "sha256": "7da4176b3c70a46014060ebf647484861882e0225f9b70d7987743975366cd27",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/longueuil-fr-desktop.jpg",
+    "original": "images/longueuil-fr-desktop.jpg",
+    "route": "/fr/longueuil",
+    "sha256": "82ebdd9ca705b274411291106a89b61d6d9c5c45eb05698c5ed80b6c0cfceacf",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/longueuil-fr-mobile.jpg",
+    "original": "images/longueuil-fr-mobile.jpg",
+    "route": "/fr/longueuil",
+    "sha256": "703cf69fe857b19e4080282838fc78c3d5c2856cf5292212015eb955fdd19b79",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/markham-en-desktop.jpg",
+    "original": "images/markham-en-desktop.jpg",
+    "route": "/markham",
+    "sha256": "29bbd12d910dbfddf4f64dad771e59e8a57f522f6099a4a2918bfcd9a91f3f08",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/markham-en-mobile.jpg",
+    "original": "images/markham-en-mobile.jpg",
+    "route": "/markham",
+    "sha256": "382c2e21ce79d28281621ce8a41287209ff1044e8dd9f635965f78289e81268a",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/markham-fr-desktop.jpg",
+    "original": "images/markham-fr-desktop.jpg",
+    "route": "/fr/markham",
+    "sha256": "f61a219fc86efdc03f08dddb78ebc4aa01f83a2cce30ea05c6983b88d4f90998",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/markham-fr-mobile.jpg",
+    "original": "images/markham-fr-mobile.jpg",
+    "route": "/fr/markham",
+    "sha256": "47c92c2f769da047939df840bb4c000d348042c767c97a15a5901e30dc45110b",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/mississauga-en-desktop.jpg",
+    "original": "images/mississauga-en-desktop.jpg",
+    "route": "/mississauga",
+    "sha256": "c8220fe3ad4b6903f3df2a0362d01d4a43b919855b3c8160e883913b28f0b266",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/mississauga-en-mobile.jpg",
+    "original": "images/mississauga-en-mobile.jpg",
+    "route": "/mississauga",
+    "sha256": "0327bf7af8705bfffb06c8ebde11d80a12548cdeb3f5326631ff58b6e3277d45",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/mississauga-fr-desktop.jpg",
+    "original": "images/mississauga-fr-desktop.jpg",
+    "route": "/fr/mississauga",
+    "sha256": "fb3c618d7fb2b82e32c2552800140e9c472957b1f3529dc389f1dcbe28396433",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/mississauga-fr-mobile.jpg",
+    "original": "images/mississauga-fr-mobile.jpg",
+    "route": "/fr/mississauga",
+    "sha256": "d4af51733b38431db76a6d3ac92b67422be9428735af3fdc9087f754ee0b6233",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/moncton-en-desktop.jpg",
+    "original": "images/moncton-en-desktop.jpg",
+    "route": "/moncton",
+    "sha256": "489f9d01dbe558a275d31a2fe5349545a36bce4bf2b6c19c750b78cc247cde71",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/moncton-en-mobile.jpg",
+    "original": "images/moncton-en-mobile.jpg",
+    "route": "/moncton",
+    "sha256": "860a3bb258c6abc93609a61bd8247bf6120cf0c47b2ba76b00659328fa76c1eb",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/moncton-fr-desktop.jpg",
+    "original": "images/moncton-fr-desktop.jpg",
+    "route": "/fr/moncton",
+    "sha256": "69a2c0fe393baa6c5bfc9c46029e9c2186032955d5014388baff38b31787d02e",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/moncton-fr-mobile.jpg",
+    "original": "images/moncton-fr-mobile.jpg",
+    "route": "/fr/moncton",
+    "sha256": "1e80d6047a950d8b61c1a9fb3aecc37c9845b7a7c7ad7fc44c9b0475291ec0d7",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/montreal-en-desktop.jpg",
+    "original": "images/montreal-en-desktop.jpg",
+    "route": "/montreal",
+    "sha256": "40e266c82ad8bf3ef819be5c489a6395b0590d58677e7e3665eadd223932a550",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/montreal-en-mobile.jpg",
+    "original": "images/montreal-en-mobile.jpg",
+    "route": "/montreal",
+    "sha256": "95936b704a4fdcfe93ae643334a853dd3324004758b15b4320750b44db473891",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/montreal-fr-desktop.jpg",
+    "original": "images/montreal-fr-desktop.jpg",
+    "route": "/fr/montreal",
+    "sha256": "330c6750ac66c11e46633cf4193881c4ed55694d3a7d6de37c089c9add8610e9",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/montreal-fr-mobile.jpg",
+    "original": "images/montreal-fr-mobile.jpg",
+    "route": "/fr/montreal",
+    "sha256": "f04073137ebef0a247e1d25a606f0005a1ef3308b4ae02634d731f5340e6c2f1",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/nanaimo-en-desktop.jpg",
+    "original": "images/nanaimo-en-desktop.jpg",
+    "route": "/nanaimo",
+    "sha256": "07cdd42c2eaa11a94d3c89b195464a27b58d264a78578783b32fe784d1e01ebd",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/nanaimo-en-mobile.jpg",
+    "original": "images/nanaimo-en-mobile.jpg",
+    "route": "/nanaimo",
+    "sha256": "1907b81e2b2ac9b661f1cc76dd59ac98ed56dd9d62f40ba4aa9bfa161d784f00",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/nanaimo-fr-desktop.jpg",
+    "original": "images/nanaimo-fr-desktop.jpg",
+    "route": "/fr/nanaimo",
+    "sha256": "8838f25ba4ab0938f7fb11648eb81ecd2df4c9dc4d8c5b762308a27f5f3a5959",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/nanaimo-fr-mobile.jpg",
+    "original": "images/nanaimo-fr-mobile.jpg",
+    "route": "/fr/nanaimo",
+    "sha256": "2d09b5b7b3d726ca27849b516a4f6db7719cc9389ce572947e5f3e4e588a52a4",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/north-york-en-desktop.jpg",
+    "original": "images/north-york-en-desktop.jpg",
+    "route": "/north-york",
+    "sha256": "45cd699bde8f9b9e0cd80a1de44ebb06c27c3d93c09c1b042d522fc3804073f6",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/north-york-en-mobile.jpg",
+    "original": "images/north-york-en-mobile.jpg",
+    "route": "/north-york",
+    "sha256": "ba56e6b9dc7dcadaec56b1c7afccacad379d129c4b33335196c273911e676e34",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/north-york-fr-desktop.jpg",
+    "original": "images/north-york-fr-desktop.jpg",
+    "route": "/fr/north-york",
+    "sha256": "19d0d4ea8f4c19fabd8a906ffef1d695b18442a0941a2d04a740e41df90e2d7c",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/north-york-fr-mobile.jpg",
+    "original": "images/north-york-fr-mobile.jpg",
+    "route": "/fr/north-york",
+    "sha256": "943bd6edfd6663595303241a0e1f21ff759174375ed520f91770de133b2b77d2",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/oshawa-en-desktop.jpg",
+    "original": "images/oshawa-en-desktop.jpg",
+    "route": "/oshawa",
+    "sha256": "de8cb10fa00d5243a1c860c50c1266a01e764b9379b97c4186725745cad555d4",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/oshawa-en-mobile.jpg",
+    "original": "images/oshawa-en-mobile.jpg",
+    "route": "/oshawa",
+    "sha256": "ad3d8694126337ea38da2eb3f76aafffd4d958d03e6a7daccf5e6965004be963",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/oshawa-fr-desktop.jpg",
+    "original": "images/oshawa-fr-desktop.jpg",
+    "route": "/fr/oshawa",
+    "sha256": "58ded304108bdd2db4f5a8e6d0288b4825f7e730f1f5850ab2b142d19a119050",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/oshawa-fr-mobile.jpg",
+    "original": "images/oshawa-fr-mobile.jpg",
+    "route": "/fr/oshawa",
+    "sha256": "c57214c9ad3245804c38967f60173185067ac100a8995d6a8b2ce53de6cc9cab",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/ottawa-en-desktop.jpg",
+    "original": "images/ottawa-en-desktop.jpg",
+    "route": "/ottawa",
+    "sha256": "eca42453ad9b2c6a289554bfc81ea700d0bb78dba1d68534ed0bb256241f23a2",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/ottawa-en-mobile.jpg",
+    "original": "images/ottawa-en-mobile.jpg",
+    "route": "/ottawa",
+    "sha256": "571fd44d4827fa8e183897020ce56ac2b893c19c3bbbf2b4f1547a7855580631",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/ottawa-fr-desktop.jpg",
+    "original": "images/ottawa-fr-desktop.jpg",
+    "route": "/fr/ottawa",
+    "sha256": "b1fd58e701fe14358c693ce539d09fee42dd2622c1351bfc69f7c2dde078c8b7",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/ottawa-fr-mobile.jpg",
+    "original": "images/ottawa-fr-mobile.jpg",
+    "route": "/fr/ottawa",
+    "sha256": "c14531c697caef65dbc2bfcb7dbdfbd8d557e03b3f83470d3b63f47ac2690082",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/paint-over-en-desktop.jpg",
+    "original": "images/paint-over-en-desktop.jpg",
+    "route": "/paint-over",
+    "sha256": "f2bb4b19b4f447c97bb3e53c1401f969d36a2d30987c8dc547dcd60e7c928551",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/paint-over-en-mobile.jpg",
+    "original": "images/paint-over-en-mobile.jpg",
+    "route": "/paint-over",
+    "sha256": "272730e0cd09678cdd39eed662e750d71528b3f6fd8e0703c90b90ee78ad4c44",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/paint-over-fr-desktop.jpg",
+    "original": "images/paint-over-fr-desktop.jpg",
+    "route": "/fr/recouvrement-peinture",
+    "sha256": "e35ea30df193a872dc3828edc83dcbd58fa0120c824e108e25df2a69a52dc4e9",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/paint-over-fr-mobile.jpg",
+    "original": "images/paint-over-fr-mobile.jpg",
+    "route": "/fr/recouvrement-peinture",
+    "sha256": "3524fae4a12158120a512214016f76c8f6cd873683d8309001ee1c48e367325b",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/pressure-washing-en-desktop.jpg",
+    "original": "images/pressure-washing-en-desktop.jpg",
+    "route": "/pressure-washing",
+    "sha256": "9f44c2469cf65af5e289cbc6a397ef00089516869809c7a294fc2f8be6536745",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/pressure-washing-en-mobile.jpg",
+    "original": "images/pressure-washing-en-mobile.jpg",
+    "route": "/pressure-washing",
+    "sha256": "a3c52364c0b4d24cc9f4a903688394f22323e62341ecb7e8a2e68537cd129bd5",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/pressure-washing-fr-desktop.jpg",
+    "original": "images/pressure-washing-fr-desktop.jpg",
+    "route": "/fr/lavage-a-pression",
+    "sha256": "e53fe5a12b18cdc98cfddda05459c9d2bb74c209a0623d04b4ddedbd570a6b0f",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/pressure-washing-fr-mobile.jpg",
+    "original": "images/pressure-washing-fr-mobile.jpg",
+    "route": "/fr/lavage-a-pression",
+    "sha256": "26cf1d57c9e9b4196d5f57b3bb8a93ff4f291239917e3bfb2db31737b7454ff3",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/quebec-city-en-desktop.jpg",
+    "original": "images/quebec-city-en-desktop.jpg",
+    "route": "/quebec-city",
+    "sha256": "caa5d420c7276b710f9cac43e83bc106f9d1b37c6da6ccfe539d50fae36e1561",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/quebec-city-en-mobile.jpg",
+    "original": "images/quebec-city-en-mobile.jpg",
+    "route": "/quebec-city",
+    "sha256": "b0ab460505f63ab49a1f857048c9f84b62101f5a4287f0e4f6c85058ac14b86b",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/quebec-city-fr-desktop.jpg",
+    "original": "images/quebec-city-fr-desktop.jpg",
+    "route": "/fr/quebec-city",
+    "sha256": "cec00af95ea6d499c9a05ee509b6094370ace80e055b5d8f227f71f946260265",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/quebec-city-fr-mobile.jpg",
+    "original": "images/quebec-city-fr-mobile.jpg",
+    "route": "/fr/quebec-city",
+    "sha256": "8d01a7d0f1cd3124e84b8b21a2235ae4b2e67efb7ba365f2a3342e82cccd180d",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/red-deer-en-desktop.jpg",
+    "original": "images/red-deer-en-desktop.jpg",
+    "route": "/red-deer",
+    "sha256": "cf5ed47a972811f5a4be92ee25dc9f273ded1377883996d3998512aa8a5a1ad9",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/red-deer-en-mobile.jpg",
+    "original": "images/red-deer-en-mobile.jpg",
+    "route": "/red-deer",
+    "sha256": "af6ce7beb67232d1723ea77fa84b4dc4dfefcc10ca8709e676ff41364943bbb0",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/red-deer-fr-desktop.jpg",
+    "original": "images/red-deer-fr-desktop.jpg",
+    "route": "/fr/red-deer",
+    "sha256": "ead48b1739d3a775ee555b198ed648838f91754975165dfcedceacff5240035e",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/red-deer-fr-mobile.jpg",
+    "original": "images/red-deer-fr-mobile.jpg",
+    "route": "/fr/red-deer",
+    "sha256": "4d5756727f62accc5f3c62bca8203e1ff91ec68fc6f0e873d5cc371e3ac12163",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/regina-en-desktop.jpg",
+    "original": "images/regina-en-desktop.jpg",
+    "route": "/regina",
+    "sha256": "d5b62855c1d1637c9544358b301351ecf584da8e95b69c63f120b8bee791c202",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/regina-en-mobile.jpg",
+    "original": "images/regina-en-mobile.jpg",
+    "route": "/regina",
+    "sha256": "7daf1d48f35f967e9656d9fd91fb527ba40b6992fb1d952b0595801104c7c63c",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/regina-fr-desktop.jpg",
+    "original": "images/regina-fr-desktop.jpg",
+    "route": "/fr/regina",
+    "sha256": "cb8d9c6373d650d42b2073ec6e2100bb104bfbfa7b188e341e052b78f64aba9c",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/regina-fr-mobile.jpg",
+    "original": "images/regina-fr-mobile.jpg",
+    "route": "/fr/regina",
+    "sha256": "228f9aee25e45d5b63d68efe58dbeff8be468aaf8e812cf97cd8cece43af41ee",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/richmond-en-desktop.jpg",
+    "original": "images/richmond-en-desktop.jpg",
+    "route": "/richmond",
+    "sha256": "9f8b2830671a3f3df8de85a31a4492fde289574e35f3ab70319e23b434d033ee",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/richmond-en-mobile.jpg",
+    "original": "images/richmond-en-mobile.jpg",
+    "route": "/richmond",
+    "sha256": "d17dc0fed34797d2c4447ccc6f328f69cd86e8406dbc80bfd4f96872c4a54b0b",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/richmond-fr-desktop.jpg",
+    "original": "images/richmond-fr-desktop.jpg",
+    "route": "/fr/richmond",
+    "sha256": "269b0d741a1f2565852a27cd85f4d4570482e44d74130490bb7c7062c277ab68",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/richmond-fr-mobile.jpg",
+    "original": "images/richmond-fr-mobile.jpg",
+    "route": "/fr/richmond",
+    "sha256": "f1924a8d1e599998dc4f5272181bafd5a8ca405f3fcd06193160d4114b87ddbe",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/saint-john-en-desktop.jpg",
+    "original": "images/saint-john-en-desktop.jpg",
+    "route": "/saint-john",
+    "sha256": "415f2e05c173cc1323b01b17baa81b621af4cd7af2d88201a294ab6e8774f258",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/saint-john-en-mobile.jpg",
+    "original": "images/saint-john-en-mobile.jpg",
+    "route": "/saint-john",
+    "sha256": "7f449bede0738c9c135608f7ef7c7c0bb2f7f5d1efa703983fc41c274a9cc866",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/saint-john-fr-desktop.jpg",
+    "original": "images/saint-john-fr-desktop.jpg",
+    "route": "/fr/saint-john",
+    "sha256": "32101f707e4683f32a92637792c26293db6c0672feea647fe1d7210f07953765",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/saint-john-fr-mobile.jpg",
+    "original": "images/saint-john-fr-mobile.jpg",
+    "route": "/fr/saint-john",
+    "sha256": "0b8df884cf605d2c58cca18281c5a8af56a8a71f7699bdc67ea3632b68c2451b",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/sandblasting-en-desktop.jpg",
+    "original": "images/sandblasting-en-desktop.jpg",
+    "route": "/sandblasting",
+    "sha256": "f836741104c4355f1f9b265b5c8c37a2da281bc8afda618e52471779860199c5",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/sandblasting-en-mobile.jpg",
+    "original": "images/sandblasting-en-mobile.jpg",
+    "route": "/sandblasting",
+    "sha256": "91d754e2de51274c628cc26b69b7fc082908e32bc00ab44727a733ab2e59c12e",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/sandblasting-fr-desktop.jpg",
+    "original": "images/sandblasting-fr-desktop.jpg",
+    "route": "/fr/sablage",
+    "sha256": "b1e5259ba2ac73395ea3e7ae3a8333e564e752c7e14527ace6e48d1ee208d44b",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/sandblasting-fr-mobile.jpg",
+    "original": "images/sandblasting-fr-mobile.jpg",
+    "route": "/fr/sablage",
+    "sha256": "dcd9ed5be3edb262fb5563774487f1c5805cfd5c7fa61115bd69712aafcb79f5",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/saskatoon-en-desktop.jpg",
+    "original": "images/saskatoon-en-desktop.jpg",
+    "route": "/saskatoon",
+    "sha256": "2ee0e9a4436558333da6b5ba5473447916f8e992905b4e5cb2ea0bdfe908b0b9",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/saskatoon-en-mobile.jpg",
+    "original": "images/saskatoon-en-mobile.jpg",
+    "route": "/saskatoon",
+    "sha256": "344ca83bcb5ca028aeda3c31539717a5c487304cf96563b5c5833875740b52e7",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/saskatoon-fr-desktop.jpg",
+    "original": "images/saskatoon-fr-desktop.jpg",
+    "route": "/fr/saskatoon",
+    "sha256": "4c84164f4caefd8984efa4660a7bb5f5fb8095c4e22748008a6544d4fde615f2",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/saskatoon-fr-mobile.jpg",
+    "original": "images/saskatoon-fr-mobile.jpg",
+    "route": "/fr/saskatoon",
+    "sha256": "77bdb9760646babec44f1133712e632f44ae2306a42352b5c0c5f9a9a94085fc",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/scarborough-en-desktop.jpg",
+    "original": "images/scarborough-en-desktop.jpg",
+    "route": "/scarborough",
+    "sha256": "06766e3ad6c38fbdd5996db553ded152d975a2ff26af0cbd69417fb29980e027",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/scarborough-en-mobile.jpg",
+    "original": "images/scarborough-en-mobile.jpg",
+    "route": "/scarborough",
+    "sha256": "371f6fd8f1ae4cb0a6ba9bf95481d2ad8dda97747af4df3642705dd7787c999a",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/scarborough-fr-desktop.jpg",
+    "original": "images/scarborough-fr-desktop.jpg",
+    "route": "/fr/scarborough",
+    "sha256": "a28b1e41206e5d3a36c5c3683c36bec497b16bb93c538bc94c8af6c128c36be6",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/scarborough-fr-mobile.jpg",
+    "original": "images/scarborough-fr-mobile.jpg",
+    "route": "/fr/scarborough",
+    "sha256": "a219e74ee56095b3668f07fb0d1bf4e61685c22f7f0abe47a4cadd306e4cd2f6",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/sherbrooke-en-desktop.jpg",
+    "original": "images/sherbrooke-en-desktop.jpg",
+    "route": "/sherbrooke",
+    "sha256": "abc83358198f6077335d57f81e604cbfe0b96f50c90b4eb0728f5b05e78ec5e7",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/sherbrooke-en-mobile.jpg",
+    "original": "images/sherbrooke-en-mobile.jpg",
+    "route": "/sherbrooke",
+    "sha256": "2f9485d33f53983f5fd1f54e73c5195ce58feafa6a711abeaf1d85e705fb1426",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/sherbrooke-fr-desktop.jpg",
+    "original": "images/sherbrooke-fr-desktop.jpg",
+    "route": "/fr/sherbrooke",
+    "sha256": "562c3cd9246a7390c5fdddeba98b487d5353447b1561ce4ac94f46050dc44286",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/sherbrooke-fr-mobile.jpg",
+    "original": "images/sherbrooke-fr-mobile.jpg",
+    "route": "/fr/sherbrooke",
+    "sha256": "c0d9aaea74aa262d165cfad04d77e7666ac512d3fa951f17d68eb11268742705",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/st-johns-en-desktop.jpg",
+    "original": "images/st-johns-en-desktop.jpg",
+    "route": "/st-johns",
+    "sha256": "ffcb132df4d043c9ce78b3ed34d4843f109bc0ee1e328918eea39c8c01a4ae8c",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/st-johns-en-mobile.jpg",
+    "original": "images/st-johns-en-mobile.jpg",
+    "route": "/st-johns",
+    "sha256": "9600ccf7e67f2b0315c1f4fd8fed59ed9e2dfe8954852d8c181b5a334c4eb2d7",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/st-johns-fr-desktop.jpg",
+    "original": "images/st-johns-fr-desktop.jpg",
+    "route": "/fr/st-johns",
+    "sha256": "e44fefe4a554563a8f99cb5b83d5a49eb3ae458b8497d307ba197efb2c0527c9",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/st-johns-fr-mobile.jpg",
+    "original": "images/st-johns-fr-mobile.jpg",
+    "route": "/fr/st-johns",
+    "sha256": "f6b1a27d95b60691e496d280e8679a52fdaa74be643fb35a4fdea07c98df611c",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/sudbury-en-desktop.jpg",
+    "original": "images/sudbury-en-desktop.jpg",
+    "route": "/sudbury",
+    "sha256": "ed6b05ebf3c9a1b537e53539c5c7107edf5e8cca595d21b7c29b3a45f9513a51",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/sudbury-en-mobile.jpg",
+    "original": "images/sudbury-en-mobile.jpg",
+    "route": "/sudbury",
+    "sha256": "444ab40d1632c0d913cf915577362854516988004943ab184a2b7511255cf681",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/sudbury-fr-desktop.jpg",
+    "original": "images/sudbury-fr-desktop.jpg",
+    "route": "/fr/sudbury",
+    "sha256": "afaff9cbcba5eaeec12bfa33eee3bc8c3d9630652a94b85dd6fbe8cbe1f069d5",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/sudbury-fr-mobile.jpg",
+    "original": "images/sudbury-fr-mobile.jpg",
+    "route": "/fr/sudbury",
+    "sha256": "39b0645a4f57ac2b71d8092e8d6d9acdba41daa83b6670bd8cbb589dfbb09471",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/surrey-en-desktop.jpg",
+    "original": "images/surrey-en-desktop.jpg",
+    "route": "/surrey",
+    "sha256": "87a2705bf53a4385e0777dbbe002f95459c97779b7b48823d06f1396770b009e",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/surrey-en-mobile.jpg",
+    "original": "images/surrey-en-mobile.jpg",
+    "route": "/surrey",
+    "sha256": "72542fa47cb87128d1747cf0c891f868ad14657984725313ba43507e41129c04",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/surrey-fr-desktop.jpg",
+    "original": "images/surrey-fr-desktop.jpg",
+    "route": "/fr/surrey",
+    "sha256": "fdbeca2b70bd02d855db8f0b20ddfe21baef3033356dd1b866e04e6c3981859e",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/surrey-fr-mobile.jpg",
+    "original": "images/surrey-fr-mobile.jpg",
+    "route": "/fr/surrey",
+    "sha256": "e304eacd3e62daa0d900a15c820f68c2e4caa822d06bec4ba703dbf9e729eeb0",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/thunder-bay-en-desktop.jpg",
+    "original": "images/thunder-bay-en-desktop.jpg",
+    "route": "/thunder-bay",
+    "sha256": "b2844a73e3023af34e8500497441d346ca2cdd6f6daae15840995a728279c5b3",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/thunder-bay-en-mobile.jpg",
+    "original": "images/thunder-bay-en-mobile.jpg",
+    "route": "/thunder-bay",
+    "sha256": "df6c7cfd637083eba775f12e3c73454982f799218463d2842fd9fc6890015e8e",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/thunder-bay-fr-desktop.jpg",
+    "original": "images/thunder-bay-fr-desktop.jpg",
+    "route": "/fr/thunder-bay",
+    "sha256": "0501235abb538b7fb326e51711a15f6554d90f62ec887026a4a68aa40a90e844",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/thunder-bay-fr-mobile.jpg",
+    "original": "images/thunder-bay-fr-mobile.jpg",
+    "route": "/fr/thunder-bay",
+    "sha256": "dd2052d9691cac03d130f35f75d0120b7ec9a0dabf6a3d089fc8fa4b52ff0dae",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/toronto-en-desktop.jpg",
+    "original": "images/toronto-en-desktop.jpg",
+    "route": "/toronto",
+    "sha256": "a80cd4acb5e4dc44d2ac52a509e607c899124ccac77cdb33fee93b2fb49ebe6a",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/toronto-en-mobile.jpg",
+    "original": "images/toronto-en-mobile.jpg",
+    "route": "/toronto",
+    "sha256": "18d7116cc1f5952781276c172edd97ed24c0201789e2c85f5c42f4ef247ed43b",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/toronto-fr-desktop.jpg",
+    "original": "images/toronto-fr-desktop.jpg",
+    "route": "/fr/toronto",
+    "sha256": "fe4ec34689ca9bb7de9e6f5ad675b277262b4b95b1491e49e20df82a131bca40",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/toronto-fr-mobile.jpg",
+    "original": "images/toronto-fr-mobile.jpg",
+    "route": "/fr/toronto",
+    "sha256": "3ef611a45efae9bea36ac0962834c9878e16d70802b7f8bf1490101350913d95",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/trois-rivieres-en-desktop.jpg",
+    "original": "images/trois-rivieres-en-desktop.jpg",
+    "route": "/trois-rivieres",
+    "sha256": "36802832830832d2fdb63a8de65b5c5f125a20933a29fa889551b0df612a0084",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/trois-rivieres-en-mobile.jpg",
+    "original": "images/trois-rivieres-en-mobile.jpg",
+    "route": "/trois-rivieres",
+    "sha256": "e30aabef04b750c8eea0a1ce865b0371b9348f5134843c992ad15d71ce92e7b7",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/trois-rivieres-fr-desktop.jpg",
+    "original": "images/trois-rivieres-fr-desktop.jpg",
+    "route": "/fr/trois-rivieres",
+    "sha256": "fac58c2a13b8cffa8ff3302e7f83ab447c7397aa384ad2b31c39bbb740f1b87a",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/trois-rivieres-fr-mobile.jpg",
+    "original": "images/trois-rivieres-fr-mobile.jpg",
+    "route": "/fr/trois-rivieres",
+    "sha256": "d65828aa3f042997da221c9b6a59e91f91789e04d2d9ef4cfd02ccb7495d0883",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/vancouver-en-desktop.jpg",
+    "original": "images/vancouver-en-desktop.jpg",
+    "route": "/vancouver",
+    "sha256": "c37985cbd3817c3a06e3ad1f9ebaff27b32c8e111b0cc18f4e893f6969b27ef0",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/vancouver-en-mobile.jpg",
+    "original": "images/vancouver-en-mobile.jpg",
+    "route": "/vancouver",
+    "sha256": "c5806e57adba3d37d3cdf36698860a53289132fda3de2d9fd42622c3d74a24f4",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/vancouver-fr-desktop.jpg",
+    "original": "images/vancouver-fr-desktop.jpg",
+    "route": "/fr/vancouver",
+    "sha256": "1759eb2e3fccb78c7acce3a2ab2e3a5999e721b80c7f98aafc4de08515a8fde6",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/vancouver-fr-mobile.jpg",
+    "original": "images/vancouver-fr-mobile.jpg",
+    "route": "/fr/vancouver",
+    "sha256": "0fcdb11fdd1f7b63f441458ad94ad99d69d935bb2ae1487080f3dad7a71db46a",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/vaughan-en-desktop.jpg",
+    "original": "images/vaughan-en-desktop.jpg",
+    "route": "/vaughan",
+    "sha256": "13092aca7ff6a2cc2b450c1927059b354eeff99373ff7fb8fbb84779cbbf147d",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/vaughan-en-mobile.jpg",
+    "original": "images/vaughan-en-mobile.jpg",
+    "route": "/vaughan",
+    "sha256": "4e5286a05510fabff122f7731243b13b4d6c7b32a70511be29d375df754aec11",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/vaughan-fr-desktop.jpg",
+    "original": "images/vaughan-fr-desktop.jpg",
+    "route": "/fr/vaughan",
+    "sha256": "f7907eb63b215dfb5b4fc40d9f10e29c400c19771704db78bbd53eeac4ebe09c",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/vaughan-fr-mobile.jpg",
+    "original": "images/vaughan-fr-mobile.jpg",
+    "route": "/fr/vaughan",
+    "sha256": "13add8bdf5fd22b719a48d7e6c7ba8775df94c2cc5fa9aecf8976f57f9073c5b",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/victoria-en-desktop.jpg",
+    "original": "images/victoria-en-desktop.jpg",
+    "route": "/victoria",
+    "sha256": "b53e5e393ffffda88dd86e5a59ff8231b518d43af69f425ee37e5b5c810c7216",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/victoria-en-mobile.jpg",
+    "original": "images/victoria-en-mobile.jpg",
+    "route": "/victoria",
+    "sha256": "b93d76262706fe0bb905db9f680feee82d7088fcf690e04d766896a518740d0b",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/victoria-fr-desktop.jpg",
+    "original": "images/victoria-fr-desktop.jpg",
+    "route": "/fr/victoria",
+    "sha256": "27deffded54ccee2e723b4443bbd4bd9cf33e6d25e1e303b8e59a56cad632b21",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/victoria-fr-mobile.jpg",
+    "original": "images/victoria-fr-mobile.jpg",
+    "route": "/fr/victoria",
+    "sha256": "26d3ffda8d254802d3b30d88369127bdc33802eaa66f051e1aa7d4fcb0c7e8a1",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/whitehorse-en-desktop.jpg",
+    "original": "images/whitehorse-en-desktop.jpg",
+    "route": "/whitehorse",
+    "sha256": "746fc620c71b9a1df99446d6a2e8cf0d80bcdd59f77ead552f9353f2d2ee3fb1",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/whitehorse-en-mobile.jpg",
+    "original": "images/whitehorse-en-mobile.jpg",
+    "route": "/whitehorse",
+    "sha256": "b6d0ef4a48b0c21e5412ffa94d8a7a5aea67b571d54210334e5de187f762806d",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/whitehorse-fr-desktop.jpg",
+    "original": "images/whitehorse-fr-desktop.jpg",
+    "route": "/fr/whitehorse",
+    "sha256": "36c8839446ba518ac0e33a14c848bb7132886d85776983fae8f91d1c4a3d9a54",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/whitehorse-fr-mobile.jpg",
+    "original": "images/whitehorse-fr-mobile.jpg",
+    "route": "/fr/whitehorse",
+    "sha256": "39bb69cef7f50939a3dcdb5a8325b5d1b913e4a432dcbba84f95d05bfb0ec55b",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/windsor-en-desktop.jpg",
+    "original": "images/windsor-en-desktop.jpg",
+    "route": "/windsor",
+    "sha256": "be1cfd8f4ea2ae420514d47cd79b02108e6d14ce7db045d7635b14cb4e2c19f3",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/windsor-en-mobile.jpg",
+    "original": "images/windsor-en-mobile.jpg",
+    "route": "/windsor",
+    "sha256": "cf90bd94d0115e34df599cc21268a0777ec4fc68456cf107cc9ef9859e70eb0f",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/windsor-fr-desktop.jpg",
+    "original": "images/windsor-fr-desktop.jpg",
+    "route": "/fr/windsor",
+    "sha256": "fc4ae88dd9b5a5fb82c1ec57215bf3950203df5b9e490c86f26fe63780570c46",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/windsor-fr-mobile.jpg",
+    "original": "images/windsor-fr-mobile.jpg",
+    "route": "/fr/windsor",
+    "sha256": "c8881bb85ff1dc34a44d5686446208ad1cc960402d43b3fb9a04414865a3f6cb",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/winnipeg-en-desktop.jpg",
+    "original": "images/winnipeg-en-desktop.jpg",
+    "route": "/winnipeg",
+    "sha256": "d77e0efad4868a32406ec161f8a091c644f2395c071cf8db567cc153ae326cb3",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/winnipeg-en-mobile.jpg",
+    "original": "images/winnipeg-en-mobile.jpg",
+    "route": "/winnipeg",
+    "sha256": "15e0674751e578bd7c1c0f4be6c978ee0d72311c4ea3352ac2ae32747c7de522",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/winnipeg-fr-desktop.jpg",
+    "original": "images/winnipeg-fr-desktop.jpg",
+    "route": "/fr/winnipeg",
+    "sha256": "9a73115769d709d9cafa1256997fae14c5f0fc7e54d49cb876e074f4ff07b35c",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  },
+  {
+    "image": "public/winnipeg-fr-mobile.jpg",
+    "original": "images/winnipeg-fr-mobile.jpg",
+    "route": "/fr/winnipeg",
+    "sha256": "ed8a4f050f53a601e5c0307f32498896168e2baa1a13995f742e1d2c50b6ae3f",
+    "source": "Local reconstruction using replacement photography",
+    "browser": "159.0.8154.107"
+  }
+]

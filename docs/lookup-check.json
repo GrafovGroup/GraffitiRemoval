@@ -1,0 +1,47 @@
+{
+  "result": "passed",
+  "viewports": [
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "network_attempts": 0,
+      "errors": 0,
+      "overflow": false
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "network_attempts": 0,
+      "errors": 0,
+      "overflow": false
+    },
+    {
+      "viewport": [
+        320,
+        680
+      ],
+      "network_attempts": 0,
+      "errors": 0,
+      "overflow": false
+    }
+  ],
+  "checks": [
+    "navigation",
+    "English/French inventory",
+    "French accents",
+    "body text",
+    "sitemap",
+    "noindex",
+    "alias filtering",
+    "calculator queries",
+    "favicon",
+    "WebP",
+    "status",
+    "empty set",
+    "reset"
+  ]
+}

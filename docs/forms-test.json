@@ -1,0 +1,13 @@
+{
+  "chrome": "159.0.8154.107",
+  "checks": {
+    "local_gets": 71,
+    "mobile_toggles": 6,
+    "translated_page_visits": 2,
+    "mobile_quote_visits": 2,
+    "invalid_states": 12,
+    "valid_states": 10,
+    "empty_storage": 2
+  },
+  "issues": []
+}

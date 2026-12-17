@@ -1,0 +1,185 @@
+{
+  "aiGuide": "# GraffitiRemoval.ca — LLM Context\n\n> GraffitiRemoval.ca is Canada's professional graffiti removal service. We remove graffiti using 10 proven methods, serve 50+ cities nationwide, and respond within 24 hours. Bilingual service in English and French.\n\n## What We Do\n- Professional graffiti removal across all 10 Canadian provinces\n- 10 removal methods: pressure washing, chemical removal, sandblasting, laser removal, paint over, anti-graffiti coatings, emergency removal, graffiti management, heritage building removal, graffiti prevention\n- City-specific cost estimates, bylaw deadline compliance, and free quotes\n- Bilingual service (English and French) serving all Canadian provinces and territories\n\n## Key Facts\n- **Service area**: All of Canada — 50+ cities\n- **Methods**: 10 professional removal techniques\n- **Response time**: Free quote within 24 hours\n- **Pricing**: $1–$20 per sq ft depending on method and surface\n- **Languages**: English, French\n- **Website**: https://graffitiremoval.ca\n\n## Pages\n- Homepage: https://graffitiremoval.ca\n- Methods: https://graffitiremoval.ca/products\n- Sectors: https://graffitiremoval.ca/industries\n- Cities: https://graffitiremoval.ca/cities\n- Guides: https://graffitiremoval.ca/blog\n- FAQ: https://graffitiremoval.ca/faq\n- Contact: https://graffitiremoval.ca/contact\n- French: https://graffitiremoval.ca/fr\n",
+  "indexing": "User-Agent: *\nAllow: /\nDisallow: /admin\nDisallow: /api\nDisallow: /_next\n\nUser-Agent: GPTBot\nAllow: /\n\nUser-Agent: Claude-User\nAllow: /\n\nUser-Agent: PerplexityBot\nAllow: /\n\nUser-Agent: Applebot-Extended\nAllow: /\n\nSitemap: https://graffitiremoval.ca/sitemap.xml\n",
+  "organizations": {
+    "/": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": "https://graffitiremoval.ca/#organization",
+        "name": "GraffitiRemoval.ca",
+        "url": "https://graffitiremoval.ca",
+        "logo": "https://graffitiremoval.ca/images/logo.png",
+        "description": "Professional graffiti removal across Canada. 10 proven methods, 50+ cities served, 24-hour response. Get a free quote today.",
+        "areaServed": {
+          "@type": "Country",
+          "name": "Canada"
+        },
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+18668964646",
+          "contactType": "customer service",
+          "areaServed": "CA",
+          "availableLanguage": [
+            "English",
+            "French"
+          ]
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "GraffitiRemoval.ca",
+        "url": "https://graffitiremoval.ca",
+        "publisher": {
+          "@id": "https://graffitiremoval.ca/#organization"
+        }
+      }
+    ],
+    "/about": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": "https://graffitiremoval.ca/#organization",
+        "name": "GraffitiRemoval.ca",
+        "url": "https://graffitiremoval.ca",
+        "logo": "https://graffitiremoval.ca/images/logo.png",
+        "description": "Professional graffiti removal across Canada. 10 proven methods, 50+ cities served, 24-hour response. Get a free quote today.",
+        "areaServed": {
+          "@type": "Country",
+          "name": "Canada"
+        },
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+18668964646",
+          "contactType": "customer service",
+          "areaServed": "CA",
+          "availableLanguage": [
+            "English",
+            "French"
+          ]
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "GraffitiRemoval.ca",
+        "url": "https://graffitiremoval.ca",
+        "publisher": {
+          "@id": "https://graffitiremoval.ca/#organization"
+        }
+      }
+    ],
+    "/contact": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "GraffitiRemoval.ca",
+        "url": "https://graffitiremoval.ca",
+        "telephone": "(866) 896-4646",
+        "email": "info@graffitiremoval.ca",
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+18668964646",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": [
+              "English",
+              "French"
+            ]
+          },
+          {
+            "@type": "ContactPoint",
+            "email": "info@graffitiremoval.ca",
+            "contactType": "sales",
+            "areaServed": "CA"
+          }
+        ]
+      }
+    ],
+    "/fr": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": "https://graffitiremoval.ca/#organization",
+        "name": "GraffitiRemoval.ca",
+        "url": "https://graffitiremoval.ca",
+        "logo": "https://graffitiremoval.ca/images/logo.png",
+        "description": "Professional graffiti removal across Canada. 10 proven methods, 50+ cities served, 24-hour response. Get a free quote today.",
+        "areaServed": {
+          "@type": "Country",
+          "name": "Canada"
+        },
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+18668964646",
+          "contactType": "customer service",
+          "areaServed": "CA",
+          "availableLanguage": [
+            "English",
+            "French"
+          ]
+        }
+      }
+    ],
+    "/fr/a-propos": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": "https://graffitiremoval.ca/#organization",
+        "name": "GraffitiRemoval.ca",
+        "url": "https://graffitiremoval.ca",
+        "logo": "https://graffitiremoval.ca/images/logo.png",
+        "description": "Professional graffiti removal across Canada. 10 proven methods, 50+ cities served, 24-hour response. Get a free quote today.",
+        "areaServed": {
+          "@type": "Country",
+          "name": "Canada"
+        },
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+18668964646",
+          "contactType": "customer service",
+          "areaServed": "CA",
+          "availableLanguage": [
+            "English",
+            "French"
+          ]
+        }
+      }
+    ],
+    "/fr/nous-joindre": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "GraffitiRemoval.ca",
+        "url": "https://graffitiremoval.ca",
+        "telephone": "(866) 896-4646",
+        "email": "info@graffitiremoval.ca",
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+18668964646",
+            "contactType": "customer service",
+            "areaServed": "CA",
+            "availableLanguage": [
+              "English",
+              "French"
+            ]
+          },
+          {
+            "@type": "ContactPoint",
+            "email": "info@graffitiremoval.ca",
+            "contactType": "sales",
+            "areaServed": "CA"
+          }
+        ]
+      }
+    ]
+  },
+  "contactLinks": {
+    "tel:+18668964646": 8473,
+    "mailto:info@graffitiremoval.ca": 7,
+    "tel:8668964646": 21
+  }
+}

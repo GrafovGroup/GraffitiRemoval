@@ -1,0 +1,141 @@
+menu_id,group,province,slug,name,href,status,observation,canonical
+ebbd7b98fa6f3987,products,,pressure-washing,Pressure Washing Graffiti Removal,/pressure-washing,200,page,/pressure-washing
+ebbd7b98fa6f3987,products,,chemical-removal,Chemical Graffiti Removal,/chemical-removal,200,page,/chemical-removal
+ebbd7b98fa6f3987,products,,sandblasting,Sandblasting Graffiti Removal,/sandblasting,200,page,/sandblasting
+ebbd7b98fa6f3987,products,,paint-over,Paint Over Graffiti Removal,/paint-over,200,page,/paint-over
+ebbd7b98fa6f3987,products,,laser-removal,Laser Graffiti Removal,/laser-removal,200,page,/laser-removal
+ebbd7b98fa6f3987,products,,anti-graffiti-coatings,Anti-Graffiti Coatings,/anti-graffiti-coatings,200,page,/anti-graffiti-coatings
+ebbd7b98fa6f3987,products,,emergency-removal,Emergency Graffiti Removal,/emergency-removal,200,page,/emergency-removal
+ebbd7b98fa6f3987,products,,graffiti-management,Recurring Graffiti Management,/graffiti-management,200,page,/graffiti-management
+ebbd7b98fa6f3987,products,,heritage-building-removal,Heritage Building Graffiti Removal,/heritage-building-removal,200,page,/heritage-building-removal
+ebbd7b98fa6f3987,products,,graffiti-prevention,Graffiti Prevention Systems,/graffiti-prevention,200,page,/graffiti-prevention
+ebbd7b98fa6f3987,industries,,commercial-graffiti-removal,Commercial Property Management,/commercial-graffiti-removal,200,page,/commercial-graffiti-removal
+ebbd7b98fa6f3987,industries,,municipal-graffiti-removal,Municipal Government,/municipal-graffiti-removal,200,page,/municipal-graffiti-removal
+ebbd7b98fa6f3987,industries,,residential-graffiti-removal,Residential Strata & HOA,/residential-graffiti-removal,200,page,/residential-graffiti-removal
+ebbd7b98fa6f3987,industries,,retail-graffiti-removal,Retail & Restaurants,/retail-graffiti-removal,200,page,/retail-graffiti-removal
+ebbd7b98fa6f3987,industries,,school-graffiti-removal,Schools & Universities,/school-graffiti-removal,200,page,/school-graffiti-removal
+ebbd7b98fa6f3987,industries,,transit-graffiti-removal,Transit & Transportation,/transit-graffiti-removal,200,page,/transit-graffiti-removal
+ebbd7b98fa6f3987,industries,,heritage-building-graffiti-removal,Heritage & Cultural Buildings,/heritage-building-graffiti-removal,200,page,/heritage-building-graffiti-removal
+ebbd7b98fa6f3987,industries,,warehouse-graffiti-removal,Industrial & Warehouses,/warehouse-graffiti-removal,200,page,/warehouse-graffiti-removal
+ebbd7b98fa6f3987,industries,,hospital-graffiti-removal,Healthcare Facilities,/hospital-graffiti-removal,200,page,/hospital-graffiti-removal
+ebbd7b98fa6f3987,industries,,hotel-graffiti-removal,Hotels & Hospitality,/hotel-graffiti-removal,200,page,/hotel-graffiti-removal
+ebbd7b98fa6f3987,citiesByProvince,Alberta,calgary,Calgary,/calgary,200,page,/calgary
+ebbd7b98fa6f3987,citiesByProvince,Alberta,edmonton,Edmonton,/edmonton,200,page,/edmonton
+ebbd7b98fa6f3987,citiesByProvince,Alberta,lethbridge,Lethbridge,/lethbridge,200,page,/lethbridge
+ebbd7b98fa6f3987,citiesByProvince,Alberta,red-deer,Red Deer,/red-deer,200,page,/red-deer
+ebbd7b98fa6f3987,citiesByProvince,British Columbia,vancouver,Vancouver,/vancouver,200,page,/vancouver
+ebbd7b98fa6f3987,citiesByProvince,British Columbia,surrey,Surrey,/surrey,200,page,/surrey
+ebbd7b98fa6f3987,citiesByProvince,British Columbia,burnaby,Burnaby,/burnaby,200,page,/burnaby
+ebbd7b98fa6f3987,citiesByProvince,British Columbia,richmond,Richmond,/richmond,200,page,/richmond
+ebbd7b98fa6f3987,citiesByProvince,British Columbia,abbotsford,Abbotsford,/abbotsford,200,page,/abbotsford
+ebbd7b98fa6f3987,citiesByProvince,British Columbia,coquitlam,Coquitlam,/coquitlam,200,page,/coquitlam
+ebbd7b98fa6f3987,citiesByProvince,British Columbia,kelowna,Kelowna,/kelowna,200,page,/kelowna
+ebbd7b98fa6f3987,citiesByProvince,British Columbia,nanaimo,Nanaimo,/nanaimo,200,page,/nanaimo
+ebbd7b98fa6f3987,citiesByProvince,British Columbia,victoria,Victoria,/victoria,200,page,/victoria
+ebbd7b98fa6f3987,citiesByProvince,Manitoba,winnipeg,Winnipeg,/winnipeg,200,page,/winnipeg
+ebbd7b98fa6f3987,citiesByProvince,Manitoba,brandon,Brandon,/brandon,200,page,/brandon
+ebbd7b98fa6f3987,citiesByProvince,New Brunswick,moncton,Moncton,/moncton,200,page,/moncton
+ebbd7b98fa6f3987,citiesByProvince,New Brunswick,saint-john,Saint John,/saint-john,200,page,/saint-john
+ebbd7b98fa6f3987,citiesByProvince,New Brunswick,fredericton,Fredericton,/fredericton,200,page,/fredericton
+ebbd7b98fa6f3987,citiesByProvince,Newfoundland and Labrador,st-johns,St. John's,/st-johns,200,page,/st-johns
+ebbd7b98fa6f3987,citiesByProvince,Nova Scotia,halifax,Halifax,/halifax,200,page,/halifax
+ebbd7b98fa6f3987,citiesByProvince,Ontario,toronto,Toronto,/toronto,200,page,/toronto
+ebbd7b98fa6f3987,citiesByProvince,Ontario,ottawa,Ottawa,/ottawa,200,page,/ottawa
+ebbd7b98fa6f3987,citiesByProvince,Ontario,mississauga,Mississauga,/mississauga,200,page,/mississauga
+ebbd7b98fa6f3987,citiesByProvince,Ontario,north-york,North York,/north-york,200,page,/north-york
+ebbd7b98fa6f3987,citiesByProvince,Ontario,brampton,Brampton,/brampton,200,page,/brampton
+ebbd7b98fa6f3987,citiesByProvince,Ontario,scarborough,Scarborough,/scarborough,200,page,/scarborough
+ebbd7b98fa6f3987,citiesByProvince,Ontario,hamilton,Hamilton,/hamilton,200,page,/hamilton
+ebbd7b98fa6f3987,citiesByProvince,Ontario,london,London,/london,200,page,/london
+ebbd7b98fa6f3987,citiesByProvince,Ontario,etobicoke,Etobicoke,/etobicoke,200,page,/etobicoke
+ebbd7b98fa6f3987,citiesByProvince,Ontario,markham,Markham,/markham,200,page,/markham
+ebbd7b98fa6f3987,citiesByProvince,Ontario,vaughan,Vaughan,/vaughan,200,page,/vaughan
+ebbd7b98fa6f3987,citiesByProvince,Ontario,kitchener,Kitchener,/kitchener,200,page,/kitchener
+ebbd7b98fa6f3987,citiesByProvince,Ontario,windsor,Windsor,/windsor,200,page,/windsor
+ebbd7b98fa6f3987,citiesByProvince,Ontario,oshawa,Oshawa,/oshawa,200,page,/oshawa
+ebbd7b98fa6f3987,citiesByProvince,Ontario,sudbury,Sudbury,/sudbury,200,page,/sudbury
+ebbd7b98fa6f3987,citiesByProvince,Ontario,barrie,Barrie,/barrie,200,page,/barrie
+ebbd7b98fa6f3987,citiesByProvince,Ontario,guelph,Guelph,/guelph,200,page,/guelph
+ebbd7b98fa6f3987,citiesByProvince,Ontario,cambridge,Cambridge,/cambridge,200,page,/cambridge
+ebbd7b98fa6f3987,citiesByProvince,Ontario,thunder-bay,Thunder Bay,/thunder-bay,200,page,/thunder-bay
+ebbd7b98fa6f3987,citiesByProvince,Prince Edward Island,charlottetown,Charlottetown,/charlottetown,200,page,/charlottetown
+ebbd7b98fa6f3987,citiesByProvince,Quebec,montreal,Montreal,/montreal,200,page,/montreal
+ebbd7b98fa6f3987,citiesByProvince,Quebec,quebec-city,Quebec City,/quebec-city,200,page,/quebec-city
+ebbd7b98fa6f3987,citiesByProvince,Quebec,laval,Laval,/laval,200,page,/laval
+ebbd7b98fa6f3987,citiesByProvince,Quebec,gatineau,Gatineau,/gatineau,200,page,/gatineau
+ebbd7b98fa6f3987,citiesByProvince,Quebec,longueuil,Longueuil,/longueuil,200,page,/longueuil
+ebbd7b98fa6f3987,citiesByProvince,Quebec,sherbrooke,Sherbrooke,/sherbrooke,200,page,/sherbrooke
+ebbd7b98fa6f3987,citiesByProvince,Quebec,trois-rivieres,Trois-Rivières,/trois-rivieres,200,page,/trois-rivieres
+ebbd7b98fa6f3987,citiesByProvince,Saskatchewan,saskatoon,Saskatoon,/saskatoon,200,page,/saskatoon
+ebbd7b98fa6f3987,citiesByProvince,Saskatchewan,regina,Regina,/regina,200,page,/regina
+ebbd7b98fa6f3987,citiesByProvince,Yukon,whitehorse,Whitehorse,/whitehorse,200,page,/whitehorse
+aac7672472c9923f,products,,pressure-washing,Enlèvement de graffitis par lavage à pression,/fr/pressure-washing,301,redirect,/fr/lavage-a-pression
+aac7672472c9923f,products,,chemical-removal,Enlèvement chimique de graffitis,/fr/chemical-removal,301,redirect,/fr/enlevement-chimique
+aac7672472c9923f,products,,sandblasting,Sablage pour enlèvement de graffitis,/fr/sandblasting,301,redirect,/fr/sablage
+aac7672472c9923f,products,,paint-over,Recouvrement de graffitis par peinture,/fr/paint-over,301,redirect,/fr/recouvrement-peinture
+aac7672472c9923f,products,,laser-removal,Enlèvement de graffitis au laser,/fr/laser-removal,301,redirect,/fr/enlevement-laser
+aac7672472c9923f,products,,anti-graffiti-coatings,Revêtements anti-graffiti,/fr/anti-graffiti-coatings,301,redirect,/fr/revetements-anti-graffiti
+aac7672472c9923f,products,,emergency-removal,Enlèvement d'urgence de graffitis,/fr/emergency-removal,301,redirect,/fr/enlevement-urgence
+aac7672472c9923f,products,,graffiti-management,Gestion récurrente des graffitis,/fr/graffiti-management,301,redirect,/fr/gestion-graffitis
+aac7672472c9923f,products,,heritage-building-removal,Enlèvement de graffitis sur bâtiments patrimoniaux,/fr/heritage-building-removal,301,redirect,/fr/enlevement-batiments-patrimoniaux
+aac7672472c9923f,products,,graffiti-prevention,Systèmes de prévention des graffitis,/fr/graffiti-prevention,301,redirect,/fr/prevention-graffitis
+aac7672472c9923f,industries,,commercial-graffiti-removal,Gestion de propriétés commerciales,/fr/commercial-graffiti-removal,301,redirect,/fr/enlevement-graffiti-commercial
+aac7672472c9923f,industries,,municipal-graffiti-removal,Gouvernement municipal,/fr/municipal-graffiti-removal,301,redirect,/fr/enlevement-graffiti-municipal
+aac7672472c9923f,industries,,residential-graffiti-removal,Copropriétés et syndicats,/fr/residential-graffiti-removal,301,redirect,/fr/enlevement-graffiti-residentiel
+aac7672472c9923f,industries,,retail-graffiti-removal,Commerce de détail et restaurants,/fr/retail-graffiti-removal,301,redirect,/fr/enlevement-graffiti-commerce
+aac7672472c9923f,industries,,school-graffiti-removal,Écoles et universités,/fr/school-graffiti-removal,301,redirect,/fr/enlevement-graffiti-ecoles
+aac7672472c9923f,industries,,transit-graffiti-removal,Transport en commun et infrastructure,/fr/transit-graffiti-removal,301,redirect,/fr/enlevement-graffiti-transport
+aac7672472c9923f,industries,,heritage-building-graffiti-removal,Bâtiments patrimoniaux et culturels,/fr/heritage-building-graffiti-removal,301,redirect,/fr/enlevement-graffiti-patrimoine
+aac7672472c9923f,industries,,warehouse-graffiti-removal,Industriel et entrepôts,/fr/warehouse-graffiti-removal,301,redirect,/fr/enlevement-graffiti-entrepots
+aac7672472c9923f,industries,,hospital-graffiti-removal,Établissements de santé,/fr/hospital-graffiti-removal,301,redirect,/fr/enlevement-graffiti-hopital
+aac7672472c9923f,industries,,hotel-graffiti-removal,Hôtels et hôtellerie,/fr/hotel-graffiti-removal,301,redirect,/fr/enlevement-graffiti-hotel
+aac7672472c9923f,citiesByProvince,Alberta,calgary,Calgary,/fr/calgary,200,page,/fr/calgary
+aac7672472c9923f,citiesByProvince,Alberta,edmonton,Edmonton,/fr/edmonton,200,page,/fr/edmonton
+aac7672472c9923f,citiesByProvince,Alberta,lethbridge,Lethbridge,/fr/lethbridge,200,page,/fr/lethbridge
+aac7672472c9923f,citiesByProvince,Alberta,red-deer,Red Deer,/fr/red-deer,200,page,/fr/red-deer
+aac7672472c9923f,citiesByProvince,Colombie-Britannique,vancouver,Vancouver,/fr/vancouver,200,page,/fr/vancouver
+aac7672472c9923f,citiesByProvince,Colombie-Britannique,surrey,Surrey,/fr/surrey,200,page,/fr/surrey
+aac7672472c9923f,citiesByProvince,Colombie-Britannique,burnaby,Burnaby,/fr/burnaby,200,page,/fr/burnaby
+aac7672472c9923f,citiesByProvince,Colombie-Britannique,richmond,Richmond,/fr/richmond,200,page,/fr/richmond
+aac7672472c9923f,citiesByProvince,Colombie-Britannique,abbotsford,Abbotsford,/fr/abbotsford,200,page,/fr/abbotsford
+aac7672472c9923f,citiesByProvince,Colombie-Britannique,coquitlam,Coquitlam,/fr/coquitlam,200,page,/fr/coquitlam
+aac7672472c9923f,citiesByProvince,Colombie-Britannique,kelowna,Kelowna,/fr/kelowna,200,page,/fr/kelowna
+aac7672472c9923f,citiesByProvince,Colombie-Britannique,nanaimo,Nanaimo,/fr/nanaimo,200,page,/fr/nanaimo
+aac7672472c9923f,citiesByProvince,Colombie-Britannique,victoria,Victoria,/fr/victoria,200,page,/fr/victoria
+aac7672472c9923f,citiesByProvince,Manitoba,winnipeg,Winnipeg,/fr/winnipeg,200,page,/fr/winnipeg
+aac7672472c9923f,citiesByProvince,Manitoba,brandon,Brandon,/fr/brandon,200,page,/fr/brandon
+aac7672472c9923f,citiesByProvince,Nouveau-Brunswick,moncton,Moncton,/fr/moncton,200,page,/fr/moncton
+aac7672472c9923f,citiesByProvince,Nouveau-Brunswick,saint-john,Saint John,/fr/saint-john,200,page,/fr/saint-john
+aac7672472c9923f,citiesByProvince,Nouveau-Brunswick,fredericton,Fredericton,/fr/fredericton,200,page,/fr/fredericton
+aac7672472c9923f,citiesByProvince,Terre-Neuve-et-Labrador,st-johns,St. John's,/fr/st-johns,200,page,/fr/st-johns
+aac7672472c9923f,citiesByProvince,Nouvelle-Écosse,halifax,Halifax,/fr/halifax,200,page,/fr/halifax
+aac7672472c9923f,citiesByProvince,Ontario,toronto,Toronto,/fr/toronto,200,page,/fr/toronto
+aac7672472c9923f,citiesByProvince,Ontario,ottawa,Ottawa,/fr/ottawa,200,page,/fr/ottawa
+aac7672472c9923f,citiesByProvince,Ontario,mississauga,Mississauga,/fr/mississauga,200,page,/fr/mississauga
+aac7672472c9923f,citiesByProvince,Ontario,north-york,North York,/fr/north-york,200,page,/fr/north-york
+aac7672472c9923f,citiesByProvince,Ontario,brampton,Brampton,/fr/brampton,200,page,/fr/brampton
+aac7672472c9923f,citiesByProvince,Ontario,scarborough,Scarborough,/fr/scarborough,200,page,/fr/scarborough
+aac7672472c9923f,citiesByProvince,Ontario,hamilton,Hamilton,/fr/hamilton,200,page,/fr/hamilton
+aac7672472c9923f,citiesByProvince,Ontario,london,London,/fr/london,200,page,/fr/london
+aac7672472c9923f,citiesByProvince,Ontario,etobicoke,Etobicoke,/fr/etobicoke,200,page,/fr/etobicoke
+aac7672472c9923f,citiesByProvince,Ontario,markham,Markham,/fr/markham,200,page,/fr/markham
+aac7672472c9923f,citiesByProvince,Ontario,vaughan,Vaughan,/fr/vaughan,200,page,/fr/vaughan
+aac7672472c9923f,citiesByProvince,Ontario,kitchener,Kitchener,/fr/kitchener,200,page,/fr/kitchener
+aac7672472c9923f,citiesByProvince,Ontario,windsor,Windsor,/fr/windsor,200,page,/fr/windsor
+aac7672472c9923f,citiesByProvince,Ontario,oshawa,Oshawa,/fr/oshawa,200,page,/fr/oshawa
+aac7672472c9923f,citiesByProvince,Ontario,sudbury,Sudbury,/fr/sudbury,200,page,/fr/sudbury
+aac7672472c9923f,citiesByProvince,Ontario,barrie,Barrie,/fr/barrie,200,page,/fr/barrie
+aac7672472c9923f,citiesByProvince,Ontario,guelph,Guelph,/fr/guelph,200,page,/fr/guelph
+aac7672472c9923f,citiesByProvince,Ontario,cambridge,Cambridge,/fr/cambridge,200,page,/fr/cambridge
+aac7672472c9923f,citiesByProvince,Ontario,thunder-bay,Thunder Bay,/fr/thunder-bay,200,page,/fr/thunder-bay
+aac7672472c9923f,citiesByProvince,Île-du-Prince-Édouard,charlottetown,Charlottetown,/fr/charlottetown,200,page,/fr/charlottetown
+aac7672472c9923f,citiesByProvince,Québec,montreal,Montreal,/fr/montreal,200,page,/fr/montreal
+aac7672472c9923f,citiesByProvince,Québec,quebec-city,Quebec City,/fr/quebec-city,200,page,/fr/quebec-city
+aac7672472c9923f,citiesByProvince,Québec,laval,Laval,/fr/laval,200,page,/fr/laval
+aac7672472c9923f,citiesByProvince,Québec,gatineau,Gatineau,/fr/gatineau,200,page,/fr/gatineau
+aac7672472c9923f,citiesByProvince,Québec,longueuil,Longueuil,/fr/longueuil,200,page,/fr/longueuil
+aac7672472c9923f,citiesByProvince,Québec,sherbrooke,Sherbrooke,/fr/sherbrooke,200,page,/fr/sherbrooke
+aac7672472c9923f,citiesByProvince,Québec,trois-rivieres,Trois-Rivières,/fr/trois-rivieres,200,page,/fr/trois-rivieres
+aac7672472c9923f,citiesByProvince,Saskatchewan,saskatoon,Saskatoon,/fr/saskatoon,200,page,/fr/saskatoon
+aac7672472c9923f,citiesByProvince,Saskatchewan,regina,Regina,/fr/regina,200,page,/fr/regina
+aac7672472c9923f,citiesByProvince,Yukon,whitehorse,Whitehorse,/fr/whitehorse,200,page,/fr/whitehorse

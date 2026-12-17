@@ -1,0 +1,26 @@
+url,via,pages
+https://app.wtf.ca/hm.js?p=graffitiremoval,script-src,4284
+https://app.wtf.ca/xp.js,script-src,4284
+https://graffitiremoval.caundefined,schema,20
+"https://maps.google.com/maps?q=Alberta,+Alberta,+Canada&t=&z=12&ie=UTF8&iwloc=&output=embed",iframe-src,2
+"https://maps.google.com/maps?q=British Columbia,+British Columbia,+Canada&t=&z=12&ie=UTF8&iwloc=&output=embed",iframe-src,1
+"https://maps.google.com/maps?q=Colombie-Britannique,+Colombie-Britannique,+Canada&t=&z=12&ie=UTF8&iwloc=&output=embed",iframe-src,1
+"https://maps.google.com/maps?q=Manitoba,+Manitoba,+Canada&t=&z=12&ie=UTF8&iwloc=&output=embed",iframe-src,2
+"https://maps.google.com/maps?q=New Brunswick,+New Brunswick,+Canada&t=&z=12&ie=UTF8&iwloc=&output=embed",iframe-src,1
+"https://maps.google.com/maps?q=Newfoundland and Labrador,+Newfoundland and Labrador,+Canada&t=&z=12&ie=UTF8&iwloc=&output=embed",iframe-src,1
+"https://maps.google.com/maps?q=Nouveau-Brunswick,+Nouveau-Brunswick,+Canada&t=&z=12&ie=UTF8&iwloc=&output=embed",iframe-src,1
+"https://maps.google.com/maps?q=Nouvelle-Écosse,+Nouvelle-Écosse,+Canada&t=&z=12&ie=UTF8&iwloc=&output=embed",iframe-src,1
+"https://maps.google.com/maps?q=Nova Scotia,+Nova Scotia,+Canada&t=&z=12&ie=UTF8&iwloc=&output=embed",iframe-src,1
+"https://maps.google.com/maps?q=Ontario,+Ontario,+Canada&t=&z=12&ie=UTF8&iwloc=&output=embed",iframe-src,2
+"https://maps.google.com/maps?q=Prince Edward Island,+Prince Edward Island,+Canada&t=&z=12&ie=UTF8&iwloc=&output=embed",iframe-src,1
+"https://maps.google.com/maps?q=Quebec,+Quebec,+Canada&t=&z=12&ie=UTF8&iwloc=&output=embed",iframe-src,1
+"https://maps.google.com/maps?q=Québec,+Québec,+Canada&t=&z=12&ie=UTF8&iwloc=&output=embed",iframe-src,1
+"https://maps.google.com/maps?q=Saskatchewan,+Saskatchewan,+Canada&t=&z=12&ie=UTF8&iwloc=&output=embed",iframe-src,2
+"https://maps.google.com/maps?q=Terre-Neuve-et-Labrador,+Terre-Neuve-et-Labrador,+Canada&t=&z=12&ie=UTF8&iwloc=&output=embed",iframe-src,1
+"https://maps.google.com/maps?q=Toronto,+Ontario,+Canada&t=&z=12&ie=UTF8&iwloc=&output=embed",iframe-src,26
+"https://maps.google.com/maps?q=Yukon,+Yukon,+Canada&t=&z=12&ie=UTF8&iwloc=&output=embed",iframe-src,2
+"https://maps.google.com/maps?q=Île-du-Prince-Édouard,+Île-du-Prince-Édouard,+Canada&t=&z=12&ie=UTF8&iwloc=&output=embed",iframe-src,1
+https://schema.org,schema,4256
+mailto:info@graffitiremoval.ca,a-href,30
+tel:+18668964646,a-href,4284
+tel:8668964646,a-href,21

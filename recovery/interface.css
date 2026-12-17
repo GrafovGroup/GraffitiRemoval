@@ -1,0 +1,21 @@
+/* Keep the dimensions of the external embed and identify the locality offline. */
+.offline-map {
+  width: 100%;
+  display: grid;
+  place-items: center;
+  color: #64748b;
+  background: #f8fafc;
+  font-size: .875rem;
+}
+.offline-map::before { content: attr(aria-label) }
+form :is(input,select,textarea) { scroll-margin-block: 6rem }
+
+/* Keep the quote action within the viewport at the desktop menu breakpoint. */
+@media (min-width: 64rem) and (max-width: 69rem) {
+  header.fixed > div:first-child > div { gap: 1rem }
+  header.fixed > div:first-child nav { gap: .75rem }
+}
+@media (max-width: 23rem) {
+  main :is(h1,h2,h3), main .prose li { overflow-wrap: anywhere }
+  main a.flex.rounded-lg.px-4.text-sm { padding-inline: .5rem; overflow-wrap: anywhere }
+}

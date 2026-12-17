@@ -1,0 +1,2067 @@
+{
+  "menus": {
+    "ebbd7b98fa6f3987": {
+      "products": [
+        {
+          "slug": "pressure-washing",
+          "name": "Pressure Washing Graffiti Removal",
+          "href": "/pressure-washing"
+        },
+        {
+          "slug": "chemical-removal",
+          "name": "Chemical Graffiti Removal",
+          "href": "/chemical-removal"
+        },
+        {
+          "slug": "sandblasting",
+          "name": "Sandblasting Graffiti Removal",
+          "href": "/sandblasting"
+        },
+        {
+          "slug": "paint-over",
+          "name": "Paint Over Graffiti Removal",
+          "href": "/paint-over"
+        },
+        {
+          "slug": "laser-removal",
+          "name": "Laser Graffiti Removal",
+          "href": "/laser-removal"
+        },
+        {
+          "slug": "anti-graffiti-coatings",
+          "name": "Anti-Graffiti Coatings",
+          "href": "/anti-graffiti-coatings"
+        },
+        {
+          "slug": "emergency-removal",
+          "name": "Emergency Graffiti Removal",
+          "href": "/emergency-removal"
+        },
+        {
+          "slug": "graffiti-management",
+          "name": "Recurring Graffiti Management",
+          "href": "/graffiti-management"
+        },
+        {
+          "slug": "heritage-building-removal",
+          "name": "Heritage Building Graffiti Removal",
+          "href": "/heritage-building-removal"
+        },
+        {
+          "slug": "graffiti-prevention",
+          "name": "Graffiti Prevention Systems",
+          "href": "/graffiti-prevention"
+        }
+      ],
+      "industries": [
+        {
+          "slug": "commercial-graffiti-removal",
+          "name": "Commercial Property Management",
+          "href": "/commercial-graffiti-removal"
+        },
+        {
+          "slug": "municipal-graffiti-removal",
+          "name": "Municipal Government",
+          "href": "/municipal-graffiti-removal"
+        },
+        {
+          "slug": "residential-graffiti-removal",
+          "name": "Residential Strata & HOA",
+          "href": "/residential-graffiti-removal"
+        },
+        {
+          "slug": "retail-graffiti-removal",
+          "name": "Retail & Restaurants",
+          "href": "/retail-graffiti-removal"
+        },
+        {
+          "slug": "school-graffiti-removal",
+          "name": "Schools & Universities",
+          "href": "/school-graffiti-removal"
+        },
+        {
+          "slug": "transit-graffiti-removal",
+          "name": "Transit & Transportation",
+          "href": "/transit-graffiti-removal"
+        },
+        {
+          "slug": "heritage-building-graffiti-removal",
+          "name": "Heritage & Cultural Buildings",
+          "href": "/heritage-building-graffiti-removal"
+        },
+        {
+          "slug": "warehouse-graffiti-removal",
+          "name": "Industrial & Warehouses",
+          "href": "/warehouse-graffiti-removal"
+        },
+        {
+          "slug": "hospital-graffiti-removal",
+          "name": "Healthcare Facilities",
+          "href": "/hospital-graffiti-removal"
+        },
+        {
+          "slug": "hotel-graffiti-removal",
+          "name": "Hotels & Hospitality",
+          "href": "/hotel-graffiti-removal"
+        }
+      ],
+      "citiesByProvince": [
+        {
+          "province": "Alberta",
+          "cities": [
+            {
+              "slug": "calgary",
+              "name": "Calgary",
+              "href": "/calgary"
+            },
+            {
+              "slug": "edmonton",
+              "name": "Edmonton",
+              "href": "/edmonton"
+            },
+            {
+              "slug": "lethbridge",
+              "name": "Lethbridge",
+              "href": "/lethbridge"
+            },
+            {
+              "slug": "red-deer",
+              "name": "Red Deer",
+              "href": "/red-deer"
+            }
+          ]
+        },
+        {
+          "province": "British Columbia",
+          "cities": [
+            {
+              "slug": "vancouver",
+              "name": "Vancouver",
+              "href": "/vancouver"
+            },
+            {
+              "slug": "surrey",
+              "name": "Surrey",
+              "href": "/surrey"
+            },
+            {
+              "slug": "burnaby",
+              "name": "Burnaby",
+              "href": "/burnaby"
+            },
+            {
+              "slug": "richmond",
+              "name": "Richmond",
+              "href": "/richmond"
+            },
+            {
+              "slug": "abbotsford",
+              "name": "Abbotsford",
+              "href": "/abbotsford"
+            },
+            {
+              "slug": "coquitlam",
+              "name": "Coquitlam",
+              "href": "/coquitlam"
+            },
+            {
+              "slug": "kelowna",
+              "name": "Kelowna",
+              "href": "/kelowna"
+            },
+            {
+              "slug": "nanaimo",
+              "name": "Nanaimo",
+              "href": "/nanaimo"
+            },
+            {
+              "slug": "victoria",
+              "name": "Victoria",
+              "href": "/victoria"
+            }
+          ]
+        },
+        {
+          "province": "Manitoba",
+          "cities": [
+            {
+              "slug": "winnipeg",
+              "name": "Winnipeg",
+              "href": "/winnipeg"
+            },
+            {
+              "slug": "brandon",
+              "name": "Brandon",
+              "href": "/brandon"
+            }
+          ]
+        },
+        {
+          "province": "New Brunswick",
+          "cities": [
+            {
+              "slug": "moncton",
+              "name": "Moncton",
+              "href": "/moncton"
+            },
+            {
+              "slug": "saint-john",
+              "name": "Saint John",
+              "href": "/saint-john"
+            },
+            {
+              "slug": "fredericton",
+              "name": "Fredericton",
+              "href": "/fredericton"
+            }
+          ]
+        },
+        {
+          "province": "Newfoundland and Labrador",
+          "cities": [
+            {
+              "slug": "st-johns",
+              "name": "St. John's",
+              "href": "/st-johns"
+            }
+          ]
+        },
+        {
+          "province": "Nova Scotia",
+          "cities": [
+            {
+              "slug": "halifax",
+              "name": "Halifax",
+              "href": "/halifax"
+            }
+          ]
+        },
+        {
+          "province": "Ontario",
+          "cities": [
+            {
+              "slug": "toronto",
+              "name": "Toronto",
+              "href": "/toronto"
+            },
+            {
+              "slug": "ottawa",
+              "name": "Ottawa",
+              "href": "/ottawa"
+            },
+            {
+              "slug": "mississauga",
+              "name": "Mississauga",
+              "href": "/mississauga"
+            },
+            {
+              "slug": "north-york",
+              "name": "North York",
+              "href": "/north-york"
+            },
+            {
+              "slug": "brampton",
+              "name": "Brampton",
+              "href": "/brampton"
+            },
+            {
+              "slug": "scarborough",
+              "name": "Scarborough",
+              "href": "/scarborough"
+            },
+            {
+              "slug": "hamilton",
+              "name": "Hamilton",
+              "href": "/hamilton"
+            },
+            {
+              "slug": "london",
+              "name": "London",
+              "href": "/london"
+            },
+            {
+              "slug": "etobicoke",
+              "name": "Etobicoke",
+              "href": "/etobicoke"
+            },
+            {
+              "slug": "markham",
+              "name": "Markham",
+              "href": "/markham"
+            },
+            {
+              "slug": "vaughan",
+              "name": "Vaughan",
+              "href": "/vaughan"
+            },
+            {
+              "slug": "kitchener",
+              "name": "Kitchener",
+              "href": "/kitchener"
+            },
+            {
+              "slug": "windsor",
+              "name": "Windsor",
+              "href": "/windsor"
+            },
+            {
+              "slug": "oshawa",
+              "name": "Oshawa",
+              "href": "/oshawa"
+            },
+            {
+              "slug": "sudbury",
+              "name": "Sudbury",
+              "href": "/sudbury"
+            },
+            {
+              "slug": "barrie",
+              "name": "Barrie",
+              "href": "/barrie"
+            },
+            {
+              "slug": "guelph",
+              "name": "Guelph",
+              "href": "/guelph"
+            },
+            {
+              "slug": "cambridge",
+              "name": "Cambridge",
+              "href": "/cambridge"
+            },
+            {
+              "slug": "thunder-bay",
+              "name": "Thunder Bay",
+              "href": "/thunder-bay"
+            }
+          ]
+        },
+        {
+          "province": "Prince Edward Island",
+          "cities": [
+            {
+              "slug": "charlottetown",
+              "name": "Charlottetown",
+              "href": "/charlottetown"
+            }
+          ]
+        },
+        {
+          "province": "Quebec",
+          "cities": [
+            {
+              "slug": "montreal",
+              "name": "Montreal",
+              "href": "/montreal"
+            },
+            {
+              "slug": "quebec-city",
+              "name": "Quebec City",
+              "href": "/quebec-city"
+            },
+            {
+              "slug": "laval",
+              "name": "Laval",
+              "href": "/laval"
+            },
+            {
+              "slug": "gatineau",
+              "name": "Gatineau",
+              "href": "/gatineau"
+            },
+            {
+              "slug": "longueuil",
+              "name": "Longueuil",
+              "href": "/longueuil"
+            },
+            {
+              "slug": "sherbrooke",
+              "name": "Sherbrooke",
+              "href": "/sherbrooke"
+            },
+            {
+              "slug": "trois-rivieres",
+              "name": "Trois-Rivières",
+              "href": "/trois-rivieres"
+            }
+          ]
+        },
+        {
+          "province": "Saskatchewan",
+          "cities": [
+            {
+              "slug": "saskatoon",
+              "name": "Saskatoon",
+              "href": "/saskatoon"
+            },
+            {
+              "slug": "regina",
+              "name": "Regina",
+              "href": "/regina"
+            }
+          ]
+        },
+        {
+          "province": "Yukon",
+          "cities": [
+            {
+              "slug": "whitehorse",
+              "name": "Whitehorse",
+              "href": "/whitehorse"
+            }
+          ]
+        }
+      ]
+    },
+    "aac7672472c9923f": {
+      "products": [
+        {
+          "slug": "pressure-washing",
+          "name": "Enlèvement de graffitis par lavage à pression",
+          "href": "/fr/pressure-washing"
+        },
+        {
+          "slug": "chemical-removal",
+          "name": "Enlèvement chimique de graffitis",
+          "href": "/fr/chemical-removal"
+        },
+        {
+          "slug": "sandblasting",
+          "name": "Sablage pour enlèvement de graffitis",
+          "href": "/fr/sandblasting"
+        },
+        {
+          "slug": "paint-over",
+          "name": "Recouvrement de graffitis par peinture",
+          "href": "/fr/paint-over"
+        },
+        {
+          "slug": "laser-removal",
+          "name": "Enlèvement de graffitis au laser",
+          "href": "/fr/laser-removal"
+        },
+        {
+          "slug": "anti-graffiti-coatings",
+          "name": "Revêtements anti-graffiti",
+          "href": "/fr/anti-graffiti-coatings"
+        },
+        {
+          "slug": "emergency-removal",
+          "name": "Enlèvement d'urgence de graffitis",
+          "href": "/fr/emergency-removal"
+        },
+        {
+          "slug": "graffiti-management",
+          "name": "Gestion récurrente des graffitis",
+          "href": "/fr/graffiti-management"
+        },
+        {
+          "slug": "heritage-building-removal",
+          "name": "Enlèvement de graffitis sur bâtiments patrimoniaux",
+          "href": "/fr/heritage-building-removal"
+        },
+        {
+          "slug": "graffiti-prevention",
+          "name": "Systèmes de prévention des graffitis",
+          "href": "/fr/graffiti-prevention"
+        }
+      ],
+      "industries": [
+        {
+          "slug": "commercial-graffiti-removal",
+          "name": "Gestion de propriétés commerciales",
+          "href": "/fr/commercial-graffiti-removal"
+        },
+        {
+          "slug": "municipal-graffiti-removal",
+          "name": "Gouvernement municipal",
+          "href": "/fr/municipal-graffiti-removal"
+        },
+        {
+          "slug": "residential-graffiti-removal",
+          "name": "Copropriétés et syndicats",
+          "href": "/fr/residential-graffiti-removal"
+        },
+        {
+          "slug": "retail-graffiti-removal",
+          "name": "Commerce de détail et restaurants",
+          "href": "/fr/retail-graffiti-removal"
+        },
+        {
+          "slug": "school-graffiti-removal",
+          "name": "Écoles et universités",
+          "href": "/fr/school-graffiti-removal"
+        },
+        {
+          "slug": "transit-graffiti-removal",
+          "name": "Transport en commun et infrastructure",
+          "href": "/fr/transit-graffiti-removal"
+        },
+        {
+          "slug": "heritage-building-graffiti-removal",
+          "name": "Bâtiments patrimoniaux et culturels",
+          "href": "/fr/heritage-building-graffiti-removal"
+        },
+        {
+          "slug": "warehouse-graffiti-removal",
+          "name": "Industriel et entrepôts",
+          "href": "/fr/warehouse-graffiti-removal"
+        },
+        {
+          "slug": "hospital-graffiti-removal",
+          "name": "Établissements de santé",
+          "href": "/fr/hospital-graffiti-removal"
+        },
+        {
+          "slug": "hotel-graffiti-removal",
+          "name": "Hôtels et hôtellerie",
+          "href": "/fr/hotel-graffiti-removal"
+        }
+      ],
+      "citiesByProvince": [
+        {
+          "province": "Alberta",
+          "cities": [
+            {
+              "slug": "calgary",
+              "name": "Calgary",
+              "href": "/fr/calgary"
+            },
+            {
+              "slug": "edmonton",
+              "name": "Edmonton",
+              "href": "/fr/edmonton"
+            },
+            {
+              "slug": "lethbridge",
+              "name": "Lethbridge",
+              "href": "/fr/lethbridge"
+            },
+            {
+              "slug": "red-deer",
+              "name": "Red Deer",
+              "href": "/fr/red-deer"
+            }
+          ]
+        },
+        {
+          "province": "Colombie-Britannique",
+          "cities": [
+            {
+              "slug": "vancouver",
+              "name": "Vancouver",
+              "href": "/fr/vancouver"
+            },
+            {
+              "slug": "surrey",
+              "name": "Surrey",
+              "href": "/fr/surrey"
+            },
+            {
+              "slug": "burnaby",
+              "name": "Burnaby",
+              "href": "/fr/burnaby"
+            },
+            {
+              "slug": "richmond",
+              "name": "Richmond",
+              "href": "/fr/richmond"
+            },
+            {
+              "slug": "abbotsford",
+              "name": "Abbotsford",
+              "href": "/fr/abbotsford"
+            },
+            {
+              "slug": "coquitlam",
+              "name": "Coquitlam",
+              "href": "/fr/coquitlam"
+            },
+            {
+              "slug": "kelowna",
+              "name": "Kelowna",
+              "href": "/fr/kelowna"
+            },
+            {
+              "slug": "nanaimo",
+              "name": "Nanaimo",
+              "href": "/fr/nanaimo"
+            },
+            {
+              "slug": "victoria",
+              "name": "Victoria",
+              "href": "/fr/victoria"
+            }
+          ]
+        },
+        {
+          "province": "Manitoba",
+          "cities": [
+            {
+              "slug": "winnipeg",
+              "name": "Winnipeg",
+              "href": "/fr/winnipeg"
+            },
+            {
+              "slug": "brandon",
+              "name": "Brandon",
+              "href": "/fr/brandon"
+            }
+          ]
+        },
+        {
+          "province": "Nouveau-Brunswick",
+          "cities": [
+            {
+              "slug": "moncton",
+              "name": "Moncton",
+              "href": "/fr/moncton"
+            },
+            {
+              "slug": "saint-john",
+              "name": "Saint John",
+              "href": "/fr/saint-john"
+            },
+            {
+              "slug": "fredericton",
+              "name": "Fredericton",
+              "href": "/fr/fredericton"
+            }
+          ]
+        },
+        {
+          "province": "Terre-Neuve-et-Labrador",
+          "cities": [
+            {
+              "slug": "st-johns",
+              "name": "St. John's",
+              "href": "/fr/st-johns"
+            }
+          ]
+        },
+        {
+          "province": "Nouvelle-Écosse",
+          "cities": [
+            {
+              "slug": "halifax",
+              "name": "Halifax",
+              "href": "/fr/halifax"
+            }
+          ]
+        },
+        {
+          "province": "Ontario",
+          "cities": [
+            {
+              "slug": "toronto",
+              "name": "Toronto",
+              "href": "/fr/toronto"
+            },
+            {
+              "slug": "ottawa",
+              "name": "Ottawa",
+              "href": "/fr/ottawa"
+            },
+            {
+              "slug": "mississauga",
+              "name": "Mississauga",
+              "href": "/fr/mississauga"
+            },
+            {
+              "slug": "north-york",
+              "name": "North York",
+              "href": "/fr/north-york"
+            },
+            {
+              "slug": "brampton",
+              "name": "Brampton",
+              "href": "/fr/brampton"
+            },
+            {
+              "slug": "scarborough",
+              "name": "Scarborough",
+              "href": "/fr/scarborough"
+            },
+            {
+              "slug": "hamilton",
+              "name": "Hamilton",
+              "href": "/fr/hamilton"
+            },
+            {
+              "slug": "london",
+              "name": "London",
+              "href": "/fr/london"
+            },
+            {
+              "slug": "etobicoke",
+              "name": "Etobicoke",
+              "href": "/fr/etobicoke"
+            },
+            {
+              "slug": "markham",
+              "name": "Markham",
+              "href": "/fr/markham"
+            },
+            {
+              "slug": "vaughan",
+              "name": "Vaughan",
+              "href": "/fr/vaughan"
+            },
+            {
+              "slug": "kitchener",
+              "name": "Kitchener",
+              "href": "/fr/kitchener"
+            },
+            {
+              "slug": "windsor",
+              "name": "Windsor",
+              "href": "/fr/windsor"
+            },
+            {
+              "slug": "oshawa",
+              "name": "Oshawa",
+              "href": "/fr/oshawa"
+            },
+            {
+              "slug": "sudbury",
+              "name": "Sudbury",
+              "href": "/fr/sudbury"
+            },
+            {
+              "slug": "barrie",
+              "name": "Barrie",
+              "href": "/fr/barrie"
+            },
+            {
+              "slug": "guelph",
+              "name": "Guelph",
+              "href": "/fr/guelph"
+            },
+            {
+              "slug": "cambridge",
+              "name": "Cambridge",
+              "href": "/fr/cambridge"
+            },
+            {
+              "slug": "thunder-bay",
+              "name": "Thunder Bay",
+              "href": "/fr/thunder-bay"
+            }
+          ]
+        },
+        {
+          "province": "Île-du-Prince-Édouard",
+          "cities": [
+            {
+              "slug": "charlottetown",
+              "name": "Charlottetown",
+              "href": "/fr/charlottetown"
+            }
+          ]
+        },
+        {
+          "province": "Québec",
+          "cities": [
+            {
+              "slug": "montreal",
+              "name": "Montreal",
+              "href": "/fr/montreal"
+            },
+            {
+              "slug": "quebec-city",
+              "name": "Quebec City",
+              "href": "/fr/quebec-city"
+            },
+            {
+              "slug": "laval",
+              "name": "Laval",
+              "href": "/fr/laval"
+            },
+            {
+              "slug": "gatineau",
+              "name": "Gatineau",
+              "href": "/fr/gatineau"
+            },
+            {
+              "slug": "longueuil",
+              "name": "Longueuil",
+              "href": "/fr/longueuil"
+            },
+            {
+              "slug": "sherbrooke",
+              "name": "Sherbrooke",
+              "href": "/fr/sherbrooke"
+            },
+            {
+              "slug": "trois-rivieres",
+              "name": "Trois-Rivières",
+              "href": "/fr/trois-rivieres"
+            }
+          ]
+        },
+        {
+          "province": "Saskatchewan",
+          "cities": [
+            {
+              "slug": "saskatoon",
+              "name": "Saskatoon",
+              "href": "/fr/saskatoon"
+            },
+            {
+              "slug": "regina",
+              "name": "Regina",
+              "href": "/fr/regina"
+            }
+          ]
+        },
+        {
+          "province": "Yukon",
+          "cities": [
+            {
+              "slug": "whitehorse",
+              "name": "Whitehorse",
+              "href": "/fr/whitehorse"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "components": {
+    "a504a62283f30c64": {
+      "copy": "Skip to main content",
+      "links": [
+        {
+          "href": "#main-content",
+          "label": "Skip to main content",
+          "rel": ""
+        }
+      ],
+      "controls": [],
+      "media": []
+    },
+    "64b9449af373cbb7": {
+      "copy": "Graffiti Removal.ca (866) 896-4646\nMethods\nSectors\nCities\nGuides\nFAQ\nAbout\nContact\nFR Get a Quote\nMethods Sectors Cities Guides FAQ About Contact\nFrançais Get a Quote →\n(866) 896-4646",
+      "links": [
+        {
+          "href": "/",
+          "label": "Graffiti Removal.ca",
+          "rel": ""
+        },
+        {
+          "href": "tel:+18668964646",
+          "label": "(866) 896-4646",
+          "rel": ""
+        },
+        {
+          "href": "/products",
+          "label": "Methods",
+          "rel": ""
+        },
+        {
+          "href": "/industries",
+          "label": "Sectors",
+          "rel": ""
+        },
+        {
+          "href": "/cities",
+          "label": "Cities",
+          "rel": ""
+        },
+        {
+          "href": "/blog",
+          "label": "Guides",
+          "rel": ""
+        },
+        {
+          "href": "/faq",
+          "label": "FAQ",
+          "rel": ""
+        },
+        {
+          "href": "/about",
+          "label": "About",
+          "rel": ""
+        },
+        {
+          "href": "/contact",
+          "label": "Contact",
+          "rel": ""
+        },
+        {
+          "href": "/fr",
+          "label": "FR",
+          "rel": ""
+        },
+        {
+          "href": "/contact",
+          "label": "Get a Quote",
+          "rel": ""
+        },
+        {
+          "href": "/products",
+          "label": "Methods",
+          "rel": ""
+        },
+        {
+          "href": "/industries",
+          "label": "Sectors",
+          "rel": ""
+        },
+        {
+          "href": "/cities",
+          "label": "Cities",
+          "rel": ""
+        },
+        {
+          "href": "/blog",
+          "label": "Guides",
+          "rel": ""
+        },
+        {
+          "href": "/faq",
+          "label": "FAQ",
+          "rel": ""
+        },
+        {
+          "href": "/about",
+          "label": "About",
+          "rel": ""
+        },
+        {
+          "href": "/contact",
+          "label": "Contact",
+          "rel": ""
+        },
+        {
+          "href": "/fr",
+          "label": "Français",
+          "rel": ""
+        },
+        {
+          "href": "/contact",
+          "label": "Get a Quote →",
+          "rel": ""
+        },
+        {
+          "href": "tel:+18668964646",
+          "label": "(866) 896-4646",
+          "rel": ""
+        }
+      ],
+      "controls": [
+        {
+          "tag": "button",
+          "label": "",
+          "attributes": {
+            "type": "button",
+            "class": "text-white hover:text-emerald-500 transition-colors p-1 -mr-1",
+            "aria-label": "Methods submenu",
+            "aria-expanded": "false",
+            "aria-controls": "header-dropdown"
+          }
+        },
+        {
+          "tag": "button",
+          "label": "",
+          "attributes": {
+            "type": "button",
+            "class": "text-white hover:text-emerald-500 transition-colors p-1 -mr-1",
+            "aria-label": "Sectors submenu",
+            "aria-expanded": "false",
+            "aria-controls": "header-dropdown"
+          }
+        },
+        {
+          "tag": "button",
+          "label": "",
+          "attributes": {
+            "type": "button",
+            "class": "text-white hover:text-emerald-500 transition-colors p-1 -mr-1",
+            "aria-label": "Cities submenu",
+            "aria-expanded": "false",
+            "aria-controls": "header-dropdown"
+          }
+        },
+        {
+          "tag": "button",
+          "label": "",
+          "attributes": {
+            "type": "button",
+            "class": "lg:hidden flex flex-col justify-center items-end gap-[5px] w-10 h-10 text-white",
+            "aria-label": "Open menu",
+            "aria-expanded": "false"
+          }
+        }
+      ],
+      "media": []
+    },
+    "02e1986b1c879f74": {
+      "copy": "Graffiti Removal.ca\nProfessional graffiti removal across Canada. 10 proven methods. 50+ cities served.\n(866) 896-4646\nServices\n- Pressure Washing Graffiti Removal\n- Chemical Graffiti Removal\n- Sandblasting Graffiti Removal\n- Paint Over Graffiti Removal\n- Laser Graffiti Removal\n- Anti-Graffiti Coatings\n- All methods →\nCities\n- Toronto\n- Montreal\n- Calgary\n- Ottawa\n- Edmonton\n- Winnipeg\n- All 50 cities →\nCompany\n- About\n- Sectors\n- Guides\n- FAQ\n- Contact\n© 2026 GraffitiRemoval.ca. All rights reserved.\nPrivacy Terms",
+      "links": [
+        {
+          "href": "/",
+          "label": "Graffiti Removal.ca",
+          "rel": ""
+        },
+        {
+          "href": "tel:+18668964646",
+          "label": "(866) 896-4646",
+          "rel": ""
+        },
+        {
+          "href": "/pressure-washing",
+          "label": "Pressure Washing Graffiti Removal",
+          "rel": ""
+        },
+        {
+          "href": "/chemical-removal",
+          "label": "Chemical Graffiti Removal",
+          "rel": ""
+        },
+        {
+          "href": "/sandblasting",
+          "label": "Sandblasting Graffiti Removal",
+          "rel": ""
+        },
+        {
+          "href": "/paint-over",
+          "label": "Paint Over Graffiti Removal",
+          "rel": ""
+        },
+        {
+          "href": "/laser-removal",
+          "label": "Laser Graffiti Removal",
+          "rel": ""
+        },
+        {
+          "href": "/anti-graffiti-coatings",
+          "label": "Anti-Graffiti Coatings",
+          "rel": ""
+        },
+        {
+          "href": "/products",
+          "label": "All methods →",
+          "rel": ""
+        },
+        {
+          "href": "/toronto",
+          "label": "Toronto",
+          "rel": ""
+        },
+        {
+          "href": "/montreal",
+          "label": "Montreal",
+          "rel": ""
+        },
+        {
+          "href": "/calgary",
+          "label": "Calgary",
+          "rel": ""
+        },
+        {
+          "href": "/ottawa",
+          "label": "Ottawa",
+          "rel": ""
+        },
+        {
+          "href": "/edmonton",
+          "label": "Edmonton",
+          "rel": ""
+        },
+        {
+          "href": "/winnipeg",
+          "label": "Winnipeg",
+          "rel": ""
+        },
+        {
+          "href": "/cities",
+          "label": "All 50 cities →",
+          "rel": ""
+        },
+        {
+          "href": "/about",
+          "label": "About",
+          "rel": ""
+        },
+        {
+          "href": "/industries",
+          "label": "Sectors",
+          "rel": ""
+        },
+        {
+          "href": "/blog",
+          "label": "Guides",
+          "rel": ""
+        },
+        {
+          "href": "/faq",
+          "label": "FAQ",
+          "rel": ""
+        },
+        {
+          "href": "/contact",
+          "label": "Contact",
+          "rel": ""
+        },
+        {
+          "href": "/privacy",
+          "label": "Privacy",
+          "rel": ""
+        },
+        {
+          "href": "/terms",
+          "label": "Terms",
+          "rel": ""
+        }
+      ],
+      "controls": [],
+      "media": []
+    },
+    "349b9fdbe7c4d6f0": {
+      "copy": "Graffiti Removal.ca (866) 896-4646\nMéthodes\nSecteurs\nVilles\nGuides\nFAQ\nÀ propos\nContact\nEN Soumission\nMéthodes Secteurs Villes Guides FAQ À propos Contact\nEnglish Soumission →\n(866) 896-4646",
+      "links": [
+        {
+          "href": "/fr",
+          "label": "Graffiti Removal.ca",
+          "rel": ""
+        },
+        {
+          "href": "tel:+18668964646",
+          "label": "(866) 896-4646",
+          "rel": ""
+        },
+        {
+          "href": "/fr/produits",
+          "label": "Méthodes",
+          "rel": ""
+        },
+        {
+          "href": "/fr/secteurs",
+          "label": "Secteurs",
+          "rel": ""
+        },
+        {
+          "href": "/fr/villes",
+          "label": "Villes",
+          "rel": ""
+        },
+        {
+          "href": "/fr/blogue",
+          "label": "Guides",
+          "rel": ""
+        },
+        {
+          "href": "/fr/faq",
+          "label": "FAQ",
+          "rel": ""
+        },
+        {
+          "href": "/fr/a-propos",
+          "label": "À propos",
+          "rel": ""
+        },
+        {
+          "href": "/fr/nous-joindre",
+          "label": "Contact",
+          "rel": ""
+        },
+        {
+          "href": "/",
+          "label": "EN",
+          "rel": ""
+        },
+        {
+          "href": "/fr/nous-joindre",
+          "label": "Soumission",
+          "rel": ""
+        },
+        {
+          "href": "/fr/produits",
+          "label": "Méthodes",
+          "rel": ""
+        },
+        {
+          "href": "/fr/secteurs",
+          "label": "Secteurs",
+          "rel": ""
+        },
+        {
+          "href": "/fr/villes",
+          "label": "Villes",
+          "rel": ""
+        },
+        {
+          "href": "/fr/blogue",
+          "label": "Guides",
+          "rel": ""
+        },
+        {
+          "href": "/fr/faq",
+          "label": "FAQ",
+          "rel": ""
+        },
+        {
+          "href": "/fr/a-propos",
+          "label": "À propos",
+          "rel": ""
+        },
+        {
+          "href": "/fr/nous-joindre",
+          "label": "Contact",
+          "rel": ""
+        },
+        {
+          "href": "/",
+          "label": "English",
+          "rel": ""
+        },
+        {
+          "href": "/fr/nous-joindre",
+          "label": "Soumission →",
+          "rel": ""
+        },
+        {
+          "href": "tel:+18668964646",
+          "label": "(866) 896-4646",
+          "rel": ""
+        }
+      ],
+      "controls": [
+        {
+          "tag": "button",
+          "label": "",
+          "attributes": {
+            "type": "button",
+            "class": "text-white hover:text-emerald-500 transition-colors p-1 -mr-1",
+            "aria-label": "Sous-menu Méthodes",
+            "aria-expanded": "false",
+            "aria-controls": "header-dropdown"
+          }
+        },
+        {
+          "tag": "button",
+          "label": "",
+          "attributes": {
+            "type": "button",
+            "class": "text-white hover:text-emerald-500 transition-colors p-1 -mr-1",
+            "aria-label": "Sous-menu Secteurs",
+            "aria-expanded": "false",
+            "aria-controls": "header-dropdown"
+          }
+        },
+        {
+          "tag": "button",
+          "label": "",
+          "attributes": {
+            "type": "button",
+            "class": "text-white hover:text-emerald-500 transition-colors p-1 -mr-1",
+            "aria-label": "Sous-menu Villes",
+            "aria-expanded": "false",
+            "aria-controls": "header-dropdown"
+          }
+        },
+        {
+          "tag": "button",
+          "label": "",
+          "attributes": {
+            "type": "button",
+            "class": "lg:hidden flex flex-col justify-center items-end gap-[5px] w-10 h-10 text-white",
+            "aria-label": "Open menu",
+            "aria-expanded": "false"
+          }
+        }
+      ],
+      "media": []
+    },
+    "38c7f7357b64dcf1": {
+      "copy": "Graffiti Removal.ca\nEnlèvement professionnel de graffitis partout au Canada. Comparez les méthodes. Soumissions gratuites.\n(866) 896-4646\nServices\n- Enlèvement de graffitis par lavage à pression\n- Enlèvement chimique de graffitis\n- Sablage pour enlèvement de graffitis\n- Recouvrement de graffitis par peinture\n- Enlèvement de graffitis au laser\n- Revêtements anti-graffiti\n- Toutes les méthodes →\nVilles\n- Toronto\n- Montreal\n- Calgary\n- Ottawa\n- Edmonton\n- Winnipeg\n- Les 50 villes →\nEntreprise\n- À propos\n- Secteurs\n- Guides\n- FAQ\n- Nous joindre\n© 2026 GraffitiRemoval.ca. Tous droits réservés.\nConfidentialité Conditions",
+      "links": [
+        {
+          "href": "/fr",
+          "label": "Graffiti Removal.ca",
+          "rel": ""
+        },
+        {
+          "href": "tel:+18668964646",
+          "label": "(866) 896-4646",
+          "rel": ""
+        },
+        {
+          "href": "/fr/lavage-a-pression",
+          "label": "Enlèvement de graffitis par lavage à pression",
+          "rel": ""
+        },
+        {
+          "href": "/fr/enlevement-chimique",
+          "label": "Enlèvement chimique de graffitis",
+          "rel": ""
+        },
+        {
+          "href": "/fr/sablage",
+          "label": "Sablage pour enlèvement de graffitis",
+          "rel": ""
+        },
+        {
+          "href": "/fr/recouvrement-peinture",
+          "label": "Recouvrement de graffitis par peinture",
+          "rel": ""
+        },
+        {
+          "href": "/fr/enlevement-laser",
+          "label": "Enlèvement de graffitis au laser",
+          "rel": ""
+        },
+        {
+          "href": "/fr/revetements-anti-graffiti",
+          "label": "Revêtements anti-graffiti",
+          "rel": ""
+        },
+        {
+          "href": "/fr/produits",
+          "label": "Toutes les méthodes →",
+          "rel": ""
+        },
+        {
+          "href": "/fr/toronto",
+          "label": "Toronto",
+          "rel": ""
+        },
+        {
+          "href": "/fr/montreal",
+          "label": "Montreal",
+          "rel": ""
+        },
+        {
+          "href": "/fr/calgary",
+          "label": "Calgary",
+          "rel": ""
+        },
+        {
+          "href": "/fr/ottawa",
+          "label": "Ottawa",
+          "rel": ""
+        },
+        {
+          "href": "/fr/edmonton",
+          "label": "Edmonton",
+          "rel": ""
+        },
+        {
+          "href": "/fr/winnipeg",
+          "label": "Winnipeg",
+          "rel": ""
+        },
+        {
+          "href": "/fr/villes",
+          "label": "Les 50 villes →",
+          "rel": ""
+        },
+        {
+          "href": "/fr/a-propos",
+          "label": "À propos",
+          "rel": ""
+        },
+        {
+          "href": "/fr/secteurs",
+          "label": "Secteurs",
+          "rel": ""
+        },
+        {
+          "href": "/fr/blogue",
+          "label": "Guides",
+          "rel": ""
+        },
+        {
+          "href": "/fr/faq",
+          "label": "FAQ",
+          "rel": ""
+        },
+        {
+          "href": "/fr/nous-joindre",
+          "label": "Nous joindre",
+          "rel": ""
+        },
+        {
+          "href": "/fr/confidentialite",
+          "label": "Confidentialité",
+          "rel": ""
+        },
+        {
+          "href": "/fr/conditions",
+          "label": "Conditions",
+          "rel": ""
+        }
+      ],
+      "controls": [],
+      "media": []
+    }
+  },
+  "quote": {
+    "choices": {
+      "jobType": [
+        {
+          "v": "",
+          "en": "Choose what you need…",
+          "fr": "Choisissez ce dont vous avez besoin…"
+        },
+        {
+          "v": "emergency-removal",
+          "en": "Emergency removal (same-day)",
+          "fr": "Enlèvement urgent (jour même)"
+        },
+        {
+          "v": "one-time-removal",
+          "en": "One-time graffiti removal",
+          "fr": "Enlèvement ponctuel"
+        },
+        {
+          "v": "recurring-management",
+          "en": "Recurring management contract",
+          "fr": "Contrat de gestion récurrent"
+        },
+        {
+          "v": "coating-install",
+          "en": "Anti-graffiti coating install",
+          "fr": "Installation de revêtement anti-graffiti"
+        },
+        {
+          "v": "property-manager-bulk",
+          "en": "Property manager — multi-property",
+          "fr": "Gestionnaire — propriétés multiples"
+        },
+        {
+          "v": "municipal-rfp",
+          "en": "Municipal / government RFP",
+          "fr": "Appel d'offres municipal / gouvernemental"
+        },
+        {
+          "v": "heritage",
+          "en": "Heritage building",
+          "fr": "Bâtiment patrimonial"
+        },
+        {
+          "v": "other",
+          "en": "Something else",
+          "fr": "Autre"
+        }
+      ],
+      "propertyType": [
+        {
+          "v": "",
+          "en": "Property type…",
+          "fr": "Type de propriété…"
+        },
+        {
+          "v": "residential",
+          "en": "Residential",
+          "fr": "Résidentiel"
+        },
+        {
+          "v": "commercial",
+          "en": "Commercial / retail",
+          "fr": "Commercial / détail"
+        },
+        {
+          "v": "multi-unit",
+          "en": "Multi-unit residential",
+          "fr": "Résidentiel multi-unités"
+        },
+        {
+          "v": "industrial",
+          "en": "Industrial / warehouse",
+          "fr": "Industriel / entrepôt"
+        },
+        {
+          "v": "transit",
+          "en": "Transit / transportation",
+          "fr": "Transit / transport"
+        },
+        {
+          "v": "school",
+          "en": "School / institution",
+          "fr": "École / institution"
+        },
+        {
+          "v": "municipal",
+          "en": "Municipal / government",
+          "fr": "Municipal / gouvernement"
+        },
+        {
+          "v": "heritage",
+          "en": "Heritage building",
+          "fr": "Bâtiment patrimonial"
+        }
+      ],
+      "timeline": [
+        {
+          "v": "",
+          "en": "When do you need it?",
+          "fr": "Délai souhaité"
+        },
+        {
+          "v": "same-day",
+          "en": "Today (same-day)",
+          "fr": "Aujourd'hui (jour même)"
+        },
+        {
+          "v": "24h",
+          "en": "Within 24 hours",
+          "fr": "Dans les 24 heures"
+        },
+        {
+          "v": "48h",
+          "en": "Within 48–72 hours",
+          "fr": "Dans les 48–72 heures"
+        },
+        {
+          "v": "this-week",
+          "en": "This week",
+          "fr": "Cette semaine"
+        },
+        {
+          "v": "flexible",
+          "en": "Flexible / scheduled",
+          "fr": "Flexible / planifié"
+        },
+        {
+          "v": "recurring",
+          "en": "Ongoing / recurring",
+          "fr": "Continu / récurrent"
+        }
+      ]
+    },
+    "prompts": {
+      "emergency-removal": {
+        "en": "Tell us: surface type, location/access, photo if possible. We respond within 4 hours during business hours, faster for hate-symbol/profanity content.",
+        "fr": "Dites-nous : type de surface, emplacement/accès, photo si possible. Réponse en 4 heures (heures ouvrables), plus rapide pour contenu haineux/profanité."
+      },
+      "recurring-management": {
+        "en": "Tell us: # of properties, current tag frequency, surfaces involved. We'll send a per-property monthly proposal.",
+        "fr": "Dites-nous : nombre de propriétés, fréquence des marquages, surfaces concernées. Proposition mensuelle par propriété."
+      },
+      "coating-install": {
+        "en": "Tell us: surface type (brick/concrete/EIFS/glass), approx. sq ft, current tag frequency. We'll quote install + ROI vs per-incident.",
+        "fr": "Dites-nous : type de surface (brique/béton/EIFS/verre), pi² approximatif, fréquence des marquages. Devis installation + ROI."
+      },
+      "property-manager-bulk": {
+        "en": "Tell us: portfolio size (# of buildings), geographic spread, current pain points. Bulk pricing for 5+ properties.",
+        "fr": "Dites-nous : taille du portefeuille (nombre de bâtiments), répartition géographique, points sensibles actuels. Tarif de gros 5+ propriétés."
+      },
+      "municipal-rfp": {
+        "en": "Tell us: jurisdiction, RFP # or solicitation reference, response deadline. We respond to municipal/government RFPs across Canada.",
+        "fr": "Dites-nous : juridiction, numéro d'appel d'offres ou référence, date limite. Nous répondons aux appels d'offres pancanadiens."
+      },
+      "heritage": {
+        "en": "Tell us: heritage designation level (municipal/provincial/federal), stone or masonry type, permit status. We use heritage-safe methods (laser, pH-neutral poultice).",
+        "fr": "Dites-nous : niveau de désignation patrimoniale (municipal/provincial/fédéral), type de pierre/maçonnerie, statut du permis. Méthodes sûres pour patrimoine."
+      },
+      "default": {
+        "en": "Surface type, graffiti size, method preference, timeline…",
+        "fr": "Type de surface, taille du graffiti, méthode souhaitée, échéancier…"
+      }
+    },
+    "messages": [
+      {
+        "en": "Request received",
+        "fr": "Demande reçue"
+      },
+      {
+        "en": "Emergency request flagged. We'll be in touch within 4 hours during business hours. For immediate dispatch, call us now.",
+        "fr": "Demande urgente signalée. Réponse dans les 4 heures (heures ouvrables). Pour expédition immédiate, appelez-nous."
+      },
+      {
+        "en": "Our team will review your request and reply with a detailed quote within 24 hours.",
+        "fr": "Notre équipe examinera votre demande et répondra avec une soumission détaillée en 24 heures."
+      },
+      {
+        "en": "Or call us directly",
+        "fr": "Ou appelez-nous directement"
+      },
+      {
+        "en": "Get in touch",
+        "fr": "Nous contacter"
+      },
+      {
+        "en": "Free quotes, no obligation. 24-hour response.",
+        "fr": "Soumissions gratuites, sans obligation. Réponse en 24 heures."
+      },
+      {
+        "en": "Call (24/7 emergency line)",
+        "fr": "Appeler (urgence 24/7)"
+      },
+      {
+        "en": "Email",
+        "fr": "Courriel"
+      },
+      {
+        "en": "What do you need?",
+        "fr": "Que cherchez-vous?"
+      },
+      {
+        "en": "Property type",
+        "fr": "Type de propriété"
+      },
+      {
+        "en": "Timeline",
+        "fr": "Délai"
+      },
+      {
+        "en": "Full name",
+        "fr": "Nom complet"
+      },
+      {
+        "en": "John Smith",
+        "fr": "Jean Tremblay"
+      },
+      {
+        "en": "Email",
+        "fr": "Courriel"
+      },
+      {
+        "en": "Phone",
+        "fr": "Téléphone"
+      },
+      {
+        "en": "City",
+        "fr": "Ville"
+      },
+      {
+        "en": "Toronto",
+        "fr": "Montréal"
+      },
+      {
+        "en": "Tell us about your project",
+        "fr": "Parlez-nous de votre projet"
+      },
+      {
+        "en": "Something went wrong. Please try again or call us directly.",
+        "fr": "Une erreur est survenue. Réessayez ou appelez-nous."
+      },
+      {
+        "en": "Sending…",
+        "fr": "Envoi…"
+      },
+      {
+        "en": "Send Request",
+        "fr": "Envoyer la demande"
+      },
+      {
+        "en": "🚨 Call now for emergency",
+        "fr": "🚨 Appeler — urgence"
+      }
+    ],
+    "errors": [
+      {
+        "en": "Please choose what you need.",
+        "fr": "Veuillez choisir ce dont vous avez besoin."
+      },
+      {
+        "en": "Please enter your full name.",
+        "fr": "Veuillez entrer votre nom complet."
+      },
+      {
+        "en": "Please enter your email address.",
+        "fr": "Veuillez entrer votre adresse courriel."
+      },
+      {
+        "en": "Please enter a valid email address.",
+        "fr": "Veuillez entrer une adresse courriel valide."
+      },
+      {
+        "en": "Please enter a valid phone number.",
+        "fr": "Veuillez entrer un numéro de téléphone valide."
+      },
+      {
+        "en": "Please enter your city.",
+        "fr": "Veuillez entrer votre ville."
+      },
+      {
+        "en": "Please describe your project (at least 10 characters).",
+        "fr": "Veuillez décrire votre projet (au moins 10 caractères)."
+      },
+      {
+        "en": "Please fix the highlighted field above.",
+        "fr": "Veuillez corriger le champ indiqué ci-dessus."
+      },
+      {
+        "en": "Please fix the {n} highlighted fields above.",
+        "fr": "Veuillez corriger les {n} champs indiqués ci-dessus."
+      }
+    ]
+  },
+  "quoteSources": [
+    "site/_next/static/chunks/02jbwoe~v3jt~.js",
+    "site/_next/static/chunks/11ao14pkn10.n.js"
+  ],
+  "calculator": {
+    "source": "site/_next/static/chunks/03n9hl_n5.vuh.js",
+    "methods": {
+      "paint-over": {
+        "en": "Paint-over (colour match)",
+        "fr": "Recouvrement (peinture jumelée)",
+        "low": 1,
+        "high": 4
+      },
+      "pressure-washing": {
+        "en": "Pressure washing",
+        "fr": "Lavage à pression",
+        "low": 2,
+        "high": 6
+      },
+      "chemical": {
+        "en": "Chemical removal",
+        "fr": "Enlèvement chimique",
+        "low": 3,
+        "high": 8
+      },
+      "sandblasting": {
+        "en": "Sandblasting",
+        "fr": "Sablage",
+        "low": 4,
+        "high": 10
+      },
+      "anti-graffiti": {
+        "en": "Anti-graffiti coating (install)",
+        "fr": "Revêtement anti-graffiti (installation)",
+        "low": 3,
+        "high": 12
+      },
+      "laser": {
+        "en": "Laser removal",
+        "fr": "Enlèvement au laser",
+        "low": 8,
+        "high": 20
+      }
+    },
+    "surfaces": {
+      "brick": {
+        "en": "Brick",
+        "fr": "Brique",
+        "recommended": [
+          "chemical",
+          "pressure-washing"
+        ]
+      },
+      "concrete": {
+        "en": "Concrete",
+        "fr": "Béton",
+        "recommended": [
+          "pressure-washing",
+          "chemical"
+        ]
+      },
+      "metal": {
+        "en": "Metal",
+        "fr": "Métal",
+        "recommended": [
+          "chemical",
+          "paint-over"
+        ]
+      },
+      "glass": {
+        "en": "Glass",
+        "fr": "Verre",
+        "recommended": [
+          "chemical"
+        ]
+      },
+      "wood": {
+        "en": "Wood",
+        "fr": "Bois",
+        "recommended": [
+          "chemical",
+          "paint-over"
+        ],
+        "notes": {
+          "en": "No sandblasting on wood — destroys grain.",
+          "fr": "Pas de sablage sur le bois — détruit le grain."
+        }
+      },
+      "stone": {
+        "en": "Stone (heritage)",
+        "fr": "Pierre (patrimoine)",
+        "recommended": [
+          "laser",
+          "chemical"
+        ],
+        "notes": {
+          "en": "Heritage permit may be required.",
+          "fr": "Permis patrimonial possiblement requis."
+        }
+      },
+      "stucco": {
+        "en": "Stucco / EIFS",
+        "fr": "Stuc / EIFS",
+        "recommended": [
+          "paint-over",
+          "chemical"
+        ],
+        "notes": {
+          "en": "EIFS warranty: avoid pressure washing.",
+          "fr": "Garantie EIFS : évitez le lavage à pression."
+        }
+      },
+      "painted": {
+        "en": "Painted surface",
+        "fr": "Surface peinte",
+        "recommended": [
+          "paint-over",
+          "chemical"
+        ]
+      }
+    },
+    "provinces": {
+      "BC": {
+        "en": "British Columbia",
+        "fr": "Colombie-Britannique",
+        "mult": 10.2
+      },
+      "AB": {
+        "en": "Alberta",
+        "fr": "Alberta",
+        "mult": 10.05
+      },
+      "SK": {
+        "en": "Saskatchewan",
+        "fr": "Saskatchewan",
+        "mult": 0.8
+      },
+      "MB": {
+        "en": "Manitoba",
+        "fr": "Manitoba",
+        "mult": 0.85
+      },
+      "ON": {
+        "en": "Ontario",
+        "fr": "Ontario",
+        "mult": 10.1
+      },
+      "QC": {
+        "en": "Quebec",
+        "fr": "Québec",
+        "mult": 1
+      },
+      "NB": {
+        "en": "New Brunswick",
+        "fr": "Nouveau-Brunswick",
+        "mult": 0.9
+      },
+      "NS": {
+        "en": "Nova Scotia",
+        "fr": "Nouvelle-Écosse",
+        "mult": 0.95
+      },
+      "PE": {
+        "en": "PEI",
+        "fr": "Île-du-Prince-Édouard",
+        "mult": 0.9
+      },
+      "NL": {
+        "en": "Newfoundland & Labrador",
+        "fr": "Terre-Neuve-et-Labrador",
+        "mult": 0.95
+      }
+    },
+    "en": {
+      "title": "Instant Graffiti Removal Cost Estimate",
+      "subtitle": "Live estimate for your job. For an exact quote with a site assessment, send us your details — free, 24-hour response.",
+      "surface": "Surface",
+      "method": "Method",
+      "sqft": "Square footage",
+      "province": "Province",
+      "emergency": "Emergency / same-day service",
+      "estLabel": "Estimated cost",
+      "estRange": "Range",
+      "breakdown": "Breakdown",
+      "base": "Base rate",
+      "regional": "Regional adjust",
+      "emergencyAdj": "Emergency premium",
+      "floor": "Minimum service charge",
+      "cta": "Get an exact quote",
+      "ctaSub": "Free assessment, 24-hour response",
+      "disclaimer": "Estimates are guidance only. Final pricing depends on access, height, surface condition, and disposal requirements.",
+      "recommended": "Recommended for this surface",
+      "pricingNote": "*Includes labour, materials, and standard cleanup. Travel and parking may apply outside major metro areas."
+    },
+    "fr": {
+      "title": "Estimation instantanée du coût d'enlèvement de graffitis",
+      "subtitle": "Estimation en direct pour votre travail. Pour un devis exact avec évaluation sur place, envoyez-nous vos détails — gratuit, réponse en 24 heures.",
+      "surface": "Surface",
+      "method": "Méthode",
+      "sqft": "Superficie (pi²)",
+      "province": "Province",
+      "emergency": "Service d'urgence / jour même",
+      "estLabel": "Coût estimé",
+      "estRange": "Plage",
+      "breakdown": "Détail",
+      "base": "Taux de base",
+      "regional": "Ajustement régional",
+      "emergencyAdj": "Surcharge urgence",
+      "floor": "Frais minimum de service",
+      "cta": "Obtenir un devis exact",
+      "ctaSub": "Évaluation gratuite, réponse en 24 heures",
+      "disclaimer": "Les estimations sont indicatives. Le prix final dépend de l'accès, la hauteur, l'état de la surface et les exigences de disposition.",
+      "recommended": "Recommandé pour cette surface",
+      "pricingNote": "*Inclut main-d'œuvre, matériaux et nettoyage standard. Déplacement et stationnement peuvent s'appliquer hors grandes métropoles."
+    },
+    "formulaJS": "(0,r.useMemo)(()=>{let e=n[u],t=s[g],r=e.low*f*t.mult,a=e.high*f*t.mult,i=b?1.5:1,o=Math.max(150,r*i),l=Math.max(150,a*i);return{lowFinal:o,highFinal:l,lowPerSqft:e.low*t.mult*i,highPerSqft:e.high*t.mult*i,hitFloor:r*i<150}},[u,f,g,b]),w=i[c],j=w.recommended.includes(u),S=new URLSearchParams({jobType:\"anti-graffiti\"===u?\"coating-install\":b?\"emergency-removal\":({stone:\"heritage\",stucco:\"one-time-removal\",glass:\"one-time-removal\",brick:\"one-time-removal\",concrete:\"one-time-removal\",metal:\"one-time-removal\",wood:\"one-time-removal\",painted:\"one-time-removal\"})[c]||\"one-time-removal\",surface:c,method:u,sqft:String(f),province:g,estimate:`${o(y.lowFinal)}-${o(y.highFinal)}`});b&&S.set(\"emergency\",\"1\");let _=(l?\"/contact\":\"/fr/nous-joindre\")+\"?\"+S.toString()"
+  },
+  "navLabels": [
+    {
+      "en": "Removal Methods",
+      "fr": "Méthodes d'enlèvement"
+    },
+    {
+      "en": "Pressure washing, chemical, laser, sandblasting and more — rated for Canadian conditions.",
+      "fr": "Lavage à pression, chimique, laser, sablage et plus — évalués pour les conditions canadiennes."
+    },
+    {
+      "en": "Property Sectors",
+      "fr": "Secteurs"
+    },
+    {
+      "en": "Commercial, municipal, residential, transit, heritage and retail properties.",
+      "fr": "Propriétés commerciales, municipales, résidentielles, de transport et patrimoniales."
+    },
+    {
+      "en": "Service Areas",
+      "fr": "Zones de service"
+    },
+    {
+      "en": "We serve cities from Victoria to St. John's.",
+      "fr": "Entrepreneurs vérifiés de Victoria à St. John's."
+    },
+    {
+      "en": "Get a Quote",
+      "fr": "Soumission"
+    },
+    {
+      "en": "Call Now",
+      "fr": "Appeler"
+    },
+    {
+      "en": "Free Quote",
+      "fr": "Soumission"
+    }
+  ],
+  "site": {
+    "domain": "graffitiremoval.ca",
+    "brandName": "GraffitiRemoval.ca",
+    "nicheEn": "Professional graffiti removal services across Canada — 10 methods, 50+ cities, fast turnaround",
+    "nicheFr": "Services professionnels d'enlèvement de graffitis partout au Canada — 10 méthodes, 50+ villes, service rapide",
+    "taglineEn": "Professional Graffiti Removal Across Canada",
+    "taglineFr": "Enlèvement professionnel de graffitis partout au Canada",
+    "descriptionEn": "Professional graffiti removal across Canada. 10 proven methods, 50+ cities served, 24-hour response. Get a free quote today.",
+    "descriptionFr": "Enlèvement professionnel de graffitis partout au Canada. 10 méthodes éprouvées, 50+ villes, réponse en 24 heures. Obtenez une soumission gratuite.",
+    "phone": "(866) 896-4646",
+    "phoneRaw": "8668964646",
+    "email": "info@graffitiremoval.ca",
+    "defaultCity": "Toronto",
+    "marketScope": "country",
+    "locale": "en-CA",
+    "locales": [
+      "en-CA",
+      "fr-CA"
+    ],
+    "address": {
+      "street": "",
+      "city": "Toronto",
+      "province": "Ontario",
+      "postalCode": "",
+      "country": "CA"
+    },
+    "openingHours": [
+      {
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "opens": "08:00",
+        "closes": "18:00"
+      }
+    ],
+    "brand": {
+      "primary": "#0D9488",
+      "secondary": "#1E293B",
+      "accent": "#F59E0B",
+      "bg": "#F8FAFC",
+      "text": "#1E293B",
+      "logoText": "GraffitiRemoval.ca"
+    },
+    "pricing": {
+      "basePrice": "3",
+      "priceRange": "$1–$20 per sq ft depending on method",
+      "currency": "CAD"
+    },
+    "social": {
+      "facebook": "",
+      "instagram": "",
+      "linkedin": "",
+      "twitter": "",
+      "google": ""
+    },
+    "googleVerification": "MOnkHdmThgHwejqqBGObveJve47jGtsimN4hPGGGqgw",
+    "googleMapsApiKey": "",
+    "googlePlaceId": "",
+    "keywords": [
+      "graffiti removal",
+      "remove graffiti",
+      "graffiti cleaning",
+      "anti graffiti coating",
+      "graffiti removal service",
+      "pressure washing graffiti",
+      "graffiti removal near me",
+      "best graffiti remover",
+      "anti graffiti paint",
+      "remove graffiti from brick",
+      "graffiti removal cost",
+      "laser graffiti removal",
+      "graffiti prevention",
+      "graffiti removal company",
+      "vandalism cleanup"
+    ],
+    "routes": {
+      "about": {
+        "en": "/about",
+        "fr": "/fr/a-propos"
+      },
+      "blog": {
+        "en": "/blog",
+        "fr": "/fr/blogue"
+      },
+      "products": {
+        "en": "/products",
+        "fr": "/fr/produits"
+      },
+      "industries": {
+        "en": "/industries",
+        "fr": "/fr/secteurs"
+      },
+      "cities": {
+        "en": "/cities",
+        "fr": "/fr/villes"
+      },
+      "contact": {
+        "en": "/contact",
+        "fr": "/fr/nous-joindre"
+      },
+      "faq": {
+        "en": "/faq",
+        "fr": "/fr/faq"
+      },
+      "privacy": {
+        "en": "/privacy",
+        "fr": "/fr/confidentialite"
+      },
+      "terms": {
+        "en": "/terms",
+        "fr": "/fr/conditions"
+      }
+    }
+  },
+  "siteSource": "site/_next/static/chunks/0sh0bft4hh.~g.js"
+}

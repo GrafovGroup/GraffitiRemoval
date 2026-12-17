@@ -1,0 +1,16 @@
+{
+  "browser": "159.0.8154.107",
+  "viewport": [
+    1440,
+    960
+  ],
+  "urls": 4256,
+  "missing": [],
+  "unrecorded_links": [],
+  "page_errors": [],
+  "blocked": {
+    "script": 8512,
+    "document": 48,
+    "fetch": 46612
+  }
+}
